@@ -1,0 +1,79 @@
+name: Upload Website Laundreee Stage GCS
+
+on:
+  workflow_dispatch:
+    #     branches:
+    #       - "fcadmin"
+    inputs:
+      client:
+        description: "Select Client(farzistore)"
+        required: true
+      environment:
+        description: "Select Environment(production, staging)"
+        required: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v2
+      - name: Extract branch set environment
+        shell: bash
+        run: |
+          echo "##[set-output name=branch;]$(echo ${{ github.event.inputs.environment }})"
+          ENVIRONMENT=${{ github.event.inputs.environment }}
+          CLIENT=${{ github.event.inputs.client }}
+          echo ::set-output name=ENVIRONMENT::$ENVIRONMENT
+          echo ::set-output name=CLIENT::$CLIENT
+        id: extract_branch
+      - id: set_var
+        run: |
+          content=`cat ./deploy/${{ steps.extract_branch.outputs.ENVIRONMENT }}/${{ steps.extract_branch.outputs.CLIENT }}/config.json`
+          # the following lines are only required for multi line json
+          content="${content//'%'/'%25'}"
+          content="${content//$'\n'/'%0A'}"
+          content="${content//$'\r'/'%0D'}"
+          # end of optional handling for multi line json
+          echo "::set-output name=packageJson::$content"
+      - name: Use Node.js ${{ matrix.node-version }}
+        uses: actions/setup-node@v1
+        with:
+          node-version: 16.x
+      - name: Cache node modules
+        uses: actions/cache@v4
+        env:
+          cache-name: cache-node-modules
+        with:
+          path: ~/.npm
+          key: ${{ runner.os }}-qa-${{ env.cache-name }}-${{ hashFiles('**/package-lock.json') }}
+          restore-keys: |
+            ${{ runner.os }}-qa-${{ env.cache-name }}-
+            ${{ runner.os }}-qa-
+            ${{ runner.os }}-
+      - run: npm install --legacy-peer-deps
+      - run: npm run build
+        env:
+          CI: ""
+          API_URI: "${{fromJson(steps.set_var.outputs.packageJson).api_url}}"
+          REACT_APP_GET_URI: "${{fromJson(steps.set_var.outputs.packageJson).REACT_APP_GET_URI}}"
+          REACT_APP_LOGO: "${{fromJson(steps.set_var.outputs.packageJson).REACT_APP_LOGO}}"
+          REACT_APP_FAVICON: "${{fromJson(steps.set_var.outputs.packageJson).REACT_APP_FAVICON}}"
+          REACT_APP_SHOW_PRINT_LABEL: "${{fromJson(steps.set_var.outputs.packageJson).REACT_APP_SHOW_PRINT_LABEL}}"
+          REACT_APP_META_TITLE: "${{fromJson(steps.set_var.outputs.packageJson).REACT_APP_META_TITLE}}"
+          REACT_APP_B2B: "${{fromJson(steps.set_var.outputs.packageJson).REACT_APP_B2B}}"
+          REACT_APP_CONTENT_BANNERS: "${{fromJson(steps.set_var.outputs.packageJson).REACT_APP_CONTENT_BANNERS}}"
+          REACT_APP_CONTENT_HEADER: "${{fromJson(steps.set_var.outputs.packageJson).REACT_APP_CONTENT_HEADER}}"
+          REACT_APP_DISCOUNTS: "${{fromJson(steps.set_var.outputs.packageJson).REACT_APP_CONTENT_HEADER}}"
+          REACT_APP_CONTACT_US: "${{fromJson(steps.set_var.outputs.packageJson).REACT_APP_CONTACT_US}}"
+          REACT_APP_ORDERS_SUBSCRIPTIONS: "${{fromJson(steps.set_var.outputs.packageJson).REACT_APP_ORDERS_SUBSCRIPTIONS}}"
+          REACT_APP_CATALOG_CATEGORIES: "${{fromJson(steps.set_var.outputs.packageJson).REACT_APP_CATALOG_CATEGORIES}}"
+          REACT_APP_GOOGLE_MAP_API: "${{fromJson(steps.set_var.outputs.packageJson).REACT_APP_GOOGLE_MAP_API}}"
+          REACT_APP_BASE_URI: "${{fromJson(steps.set_var.outputs.packageJson).REACT_APP_BASE_URI}}"
+          REACT_APP_REST_URI: "${{fromJson(steps.set_var.outputs.packageJson).REACT_APP_REST_URI}}"
+      - run: cd build && cp -r dashboard/* .
+      - name: Google Cloud Storage Bucket Sync (GCP,GCS)
+        uses: deathping1994/gcs-bucket-sync-action@d1d0b2a0b8e48a209498c9f95943db25040f4b7e
+        with:
+          secrets: ${{ secrets.google_service_account_credentials }}
+          bucket: "laundreeeadminstage.farziengineer.co"
+          sync_dir: "build"
+          exclude: '.*\.md$|\.gitignore$|\.git/.*$|\.github/.*$'

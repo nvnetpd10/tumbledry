@@ -1,0 +1,33 @@
+pipeline {
+
+  agent any
+
+  stages {
+
+    stage('Checkout Source') {
+      steps {
+        git url:'https://github.com/deathping1994/farzicom-dashboard', branch:'2.11',credentialsId: '32a26027-b6a6-4fa6-a915-e32be20a18fb'
+      }
+    }
+
+      stage("Build image") {
+            steps {
+                script {
+                    myapp = docker.build("akshayfarziengineer1995/saleor-platform-dashboard:latest")
+                }
+            }
+        }
+
+
+      stage("Push image") {
+            steps {
+                withDockerRegistry([ credentialsId: "fada616e-5a17-40e3-811e-18d107daef9b", url: "" ]) {
+          sh 'docker push akshayfarziengineer1995/saleor-platform-dashboard:latest'
+          
+                }
+            }
+        }
+
+  }
+
+}

@@ -1,0 +1,15 @@
+{
+  "api_url": "https://laundreeehapi.farziengineer.co/graphql/?source=website",
+  "bucket_name": "fcadmin.farziengineer.co",
+  "cf_zone": "db7c2b9138844acedaa1dd0574b06100",
+  "REACT_APP_LOGO": "https://farzistore-media.farziengineer.co/media/logo.png",
+  "REACT_APP_FAVICON": "https://farzistore-media.farziengineer.co/hosted/favicon-32x32-355c77ed3b76.png",
+  "REACT_APP_GET_URI": "https://laundreeehapi.farziengineer.co/graphql/?source=website",
+  "REACT_APP_BASE_URI":"https://laundreeeadminstage.farziengineer.co",
+  "REACT_APP_SHOW_PRINT_LABEL": true,
+  "REACT_APP_META_TITLE": "Tumbledry",
+  "REACT_APP_CONTENT_BANNERS": "true",
+  "REACT_APP_CONTENT_HEADER": "true",
+  "REACT_APP_GOOGLE_MAP_API": "AIzaSyBE50DXKjCsd-2xC6uHr4eNbTAsns6weE0",
+  "REACT_APP_REST_URI": "https://laundreeehapi.farziengineer.co/rest"
+}

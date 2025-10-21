@@ -1,0 +1,3393 @@
+/* tslint:disable */
+/* eslint-disable */
+// This file was automatically generated and should not be edited.
+
+//==============================================================
+// START Enums and Input Objects
+//==============================================================
+
+/**
+ * An enumeration.
+ */
+export enum AccountErrorCode {
+  ACTIVATE_OWN_ACCOUNT = "ACTIVATE_OWN_ACCOUNT",
+  ACTIVATE_SUPERUSER_ACCOUNT = "ACTIVATE_SUPERUSER_ACCOUNT",
+  CLIENTID_REQUIRED = "CLIENTID_REQUIRED",
+  CLIENT_NOT_EXISTS = "CLIENT_NOT_EXISTS",
+  DEACTIVATE_OWN_ACCOUNT = "DEACTIVATE_OWN_ACCOUNT",
+  DEACTIVATE_SUPERUSER_ACCOUNT = "DEACTIVATE_SUPERUSER_ACCOUNT",
+  DELETE_NON_STAFF_USER = "DELETE_NON_STAFF_USER",
+  DELETE_OWN_ACCOUNT = "DELETE_OWN_ACCOUNT",
+  DELETE_STAFF_ACCOUNT = "DELETE_STAFF_ACCOUNT",
+  DELETE_SUPERUSER_ACCOUNT = "DELETE_SUPERUSER_ACCOUNT",
+  DUPLICATED_INPUT_ITEM = "DUPLICATED_INPUT_ITEM",
+  GRAPHQL_ERROR = "GRAPHQL_ERROR",
+  INVALID = "INVALID",
+  INVALID_CLIENT = "INVALID_CLIENT",
+  INVALID_CREDENTIALS = "INVALID_CREDENTIALS",
+  INVALID_PASSWORD = "INVALID_PASSWORD",
+  JWT_DECODE_ERROR = "JWT_DECODE_ERROR",
+  JWT_INVALID_CSRF_TOKEN = "JWT_INVALID_CSRF_TOKEN",
+  JWT_INVALID_TOKEN = "JWT_INVALID_TOKEN",
+  JWT_MISSING_TOKEN = "JWT_MISSING_TOKEN",
+  JWT_SIGNATURE_EXPIRED = "JWT_SIGNATURE_EXPIRED",
+  LEFT_NOT_MANAGEABLE_PERMISSION = "LEFT_NOT_MANAGEABLE_PERMISSION",
+  NOT_FOUND = "NOT_FOUND",
+  NOT_LOGINED_USER = "NOT_LOGINED_USER",
+  OUT_OF_SCOPE_GROUP = "OUT_OF_SCOPE_GROUP",
+  OUT_OF_SCOPE_PERMISSION = "OUT_OF_SCOPE_PERMISSION",
+  OUT_OF_SCOPE_SERVICE_ACCOUNT = "OUT_OF_SCOPE_SERVICE_ACCOUNT",
+  OUT_OF_SCOPE_USER = "OUT_OF_SCOPE_USER",
+  PASSWORD_ENTIRELY_NUMERIC = "PASSWORD_ENTIRELY_NUMERIC",
+  PASSWORD_TOO_COMMON = "PASSWORD_TOO_COMMON",
+  PASSWORD_TOO_SHORT = "PASSWORD_TOO_SHORT",
+  PASSWORD_TOO_SIMILAR = "PASSWORD_TOO_SIMILAR",
+  REQUIRED = "REQUIRED",
+  REQUIRE_AUTHORIZATION = "REQUIRE_AUTHORIZATION",
+  REQUIRE_SUPERUSER_PERMISSION = "REQUIRE_SUPERUSER_PERMISSION",
+  UNAUTHORIZED_USER = "UNAUTHORIZED_USER",
+  UNIQUE = "UNIQUE",
+}
+
+/**
+ * An enumeration.
+ */
+export enum AddressTypes {
+  HOME = "HOME",
+  OTHER = "OTHER",
+  WORK = "WORK",
+}
+
+export enum ApiCallsSort {
+  ACTION_PERFORMED = "ACTION_PERFORMED",
+  API_NAME = "API_NAME",
+  CREATED = "CREATED",
+  DESCRIPTION = "DESCRIPTION",
+  USER = "USER",
+  USER_EMAIL = "USER_EMAIL",
+}
+
+/**
+ * An enumeration.
+ */
+export enum AppErrorCode {
+  FORBIDDEN = "FORBIDDEN",
+  GRAPHQL_ERROR = "GRAPHQL_ERROR",
+  INVALID = "INVALID",
+  INVALID_MANIFEST_FORMAT = "INVALID_MANIFEST_FORMAT",
+  INVALID_PERMISSION = "INVALID_PERMISSION",
+  INVALID_STATUS = "INVALID_STATUS",
+  INVALID_URL_FORMAT = "INVALID_URL_FORMAT",
+  MANIFEST_URL_CANT_CONNECT = "MANIFEST_URL_CANT_CONNECT",
+  NOT_FOUND = "NOT_FOUND",
+  OUT_OF_SCOPE_APP = "OUT_OF_SCOPE_APP",
+  OUT_OF_SCOPE_PERMISSION = "OUT_OF_SCOPE_PERMISSION",
+  REQUIRED = "REQUIRED",
+  UNIQUE = "UNIQUE",
+}
+
+export enum AppSortField {
+  CREATION_DATE = "CREATION_DATE",
+  NAME = "NAME",
+}
+
+/**
+ * An enumeration.
+ */
+export enum AppTypeEnum {
+  LOCAL = "LOCAL",
+  THIRDPARTY = "THIRDPARTY",
+}
+
+export enum ArchiveOrderSortField {
+  CREATION_DATE = "CREATION_DATE",
+  CUSTOMER = "CUSTOMER",
+  FULFILLMENT_STATUS = "FULFILLMENT_STATUS",
+  NUMBER = "NUMBER",
+  TOTAL = "TOTAL",
+}
+
+/**
+ * An enumeration.
+ */
+export enum ArchiveOrderStatus {
+  CANCELED = "CANCELED",
+  DISCARDED = "DISCARDED",
+  DRAFT = "DRAFT",
+  FULFILLED = "FULFILLED",
+  PARTIALLY_FULFILLED = "PARTIALLY_FULFILLED",
+  UNFULFILLED = "UNFULFILLED",
+  
+}
+
+/**
+ * An enumeration.
+ */
+export enum AttributeInputTypeEnum {
+  DROPDOWN = "DROPDOWN",
+  MULTISELECT = "MULTISELECT",
+}
+
+export enum AttributeSortField {
+  AVAILABLE_IN_GRID = "AVAILABLE_IN_GRID",
+  FILTERABLE_IN_DASHBOARD = "FILTERABLE_IN_DASHBOARD",
+  FILTERABLE_IN_STOREFRONT = "FILTERABLE_IN_STOREFRONT",
+  IS_VARIANT_ONLY = "IS_VARIANT_ONLY",
+  NAME = "NAME",
+  SLUG = "SLUG",
+  STOREFRONT_SEARCH_POSITION = "STOREFRONT_SEARCH_POSITION",
+  VALUE_REQUIRED = "VALUE_REQUIRED",
+  VISIBLE_IN_STOREFRONT = "VISIBLE_IN_STOREFRONT",
+}
+
+export enum AttributeTypeEnum {
+  PRODUCT = "PRODUCT",
+  VARIANT = "VARIANT",
+}
+
+export enum AttributeValueType {
+  COLOR = "COLOR",
+  GRADIENT = "GRADIENT",
+  STRING = "STRING",
+  URL = "URL",
+}
+
+/**
+ * An enumeration.
+ */
+export enum AuthorizationKeyType {
+  FACEBOOK = "FACEBOOK",
+  GOOGLE_OAUTH2 = "GOOGLE_OAUTH2",
+}
+
+/**
+ * An enumeration.
+ */
+export enum BannerErrorCodeEnum {
+  INVALID = "INVALID",
+}
+
+/**
+ * An enumeration.
+ */
+export enum BannerType {
+  BANNERTYPES_CATEGORY = "BANNERTYPES_CATEGORY",
+  BANNERTYPES_COLLECTION = "BANNERTYPES_COLLECTION",
+  BANNERTYPES_HER0 = "BANNERTYPES_HER0",
+  BANNERTYPES_HOME_PAGE = "BANNERTYPES_HOME_PAGE",
+  BANNERTYPES_HOME_PAGE_SECONDARY = "BANNERTYPES_HOME_PAGE_SECONDARY",
+  BANNERTYPES_INFOGRAPHIC = "BANNERTYPES_INFOGRAPHIC",
+  BANNERTYPES_MARKETING = "BANNERTYPES_MARKETING",
+  BANNERTYPES_PRODUCT = "BANNERTYPES_PRODUCT",
+  BANNERTYPES_SALE = "BANNERTYPES_SALE",
+}
+
+/**
+ * An enumeration.
+ */
+export enum BannerTypes {
+  CATEGORY = "CATEGORY",
+  COLLECTION = "COLLECTION",
+  HER0 = "HER0",
+  HOME_PAGE = "HOME_PAGE",
+  HOME_PAGE_SECONDARY = "HOME_PAGE_SECONDARY",
+  INFOGRAPHIC = "INFOGRAPHIC",
+  MARKETING = "MARKETING",
+  PRODUCT = "PRODUCT",
+  SALE = "SALE",
+}
+
+export enum BulkActionCSVLogsSort {
+  ACTION_PERFORMED = "ACTION_PERFORMED",
+  API_NAME = "API_NAME",
+  CREATED = "CREATED",
+  DESCRIPTION = "DESCRIPTION",
+  USER_EMAIL = "USER_EMAIL",
+}
+
+/**
+ * An enumeration.
+ */
+export enum CMSContentType {
+  BOOLEAN = "BOOLEAN",
+  FLOAT = "FLOAT",
+  INTEGER = "INTEGER",
+  LIST = "LIST",
+  STRING = "STRING",
+}
+
+export enum CategorySortField {
+  NAME = "NAME",
+  PRODUCT_COUNT = "PRODUCT_COUNT",
+  SUBCATEGORY_COUNT = "SUBCATEGORY_COUNT",
+}
+
+/**
+ * An enumeration.
+ */
+export enum CheckoutErrorCode {
+  BILLING_ADDRESS_NOT_SET = "BILLING_ADDRESS_NOT_SET",
+  CHECKOUTS_TOTAL_UNMATCHED = "CHECKOUTS_TOTAL_UNMATCHED",
+  CHECKOUT_NOT_FULLY_PAID = "CHECKOUT_NOT_FULLY_PAID",
+  COD_NOT_APPLICABLE = "COD_NOT_APPLICABLE",
+  COD_NOT_APPLICABLE_FOR_PRODUCT_IN_CART = "COD_NOT_APPLICABLE_FOR_PRODUCT_IN_CART",
+  GRAPHQL_ERROR = "GRAPHQL_ERROR",
+  INSUFFICIENT_STOCK = "INSUFFICIENT_STOCK",
+  INVALID = "INVALID",
+  INVALID_SHIPPING_METHOD = "INVALID_SHIPPING_METHOD",
+  NOT_FOUND = "NOT_FOUND",
+  PAYMENT_ERROR = "PAYMENT_ERROR",
+  PRODUCT_NOT_PUBLISHED = "PRODUCT_NOT_PUBLISHED",
+  PRODUCT_UNAVAILABLE_FOR_PURCHASE = "PRODUCT_UNAVAILABLE_FOR_PURCHASE",
+  QUANTITY_GREATER_THAN_LIMIT = "QUANTITY_GREATER_THAN_LIMIT",
+  REQUIRED = "REQUIRED",
+  RTO_CUSTOMER_FOUND = "RTO_CUSTOMER_FOUND",
+  SHIPPING_ADDRESS_NOT_SET = "SHIPPING_ADDRESS_NOT_SET",
+  SHIPPING_METHOD_NOT_APPLICABLE = "SHIPPING_METHOD_NOT_APPLICABLE",
+  SHIPPING_METHOD_NOT_SET = "SHIPPING_METHOD_NOT_SET",
+  SHIPPING_NOT_REQUIRED = "SHIPPING_NOT_REQUIRED",
+  TAX_ERROR = "TAX_ERROR",
+  UNIQUE = "UNIQUE",
+  VOUCHER_NOT_APPLICABLE = "VOUCHER_NOT_APPLICABLE",
+  ZERO_QUANTITY = "ZERO_QUANTITY",
+  ZERO_WEIGHT = "ZERO_WEIGHT",
+}
+
+/**
+ * An enumeration.
+ */
+export enum CheckoutEventsEnum {
+  NOTE_ADDED = "NOTE_ADDED",
+}
+
+export enum ClientFeatureStatusFilterEnum {
+  DISABLE = "DISABLE",
+  ENABLE = "ENABLE",
+}
+
+export enum ClientOrderField {
+  NAME = "NAME",
+}
+
+/**
+ * An enumeration.
+ */
+export enum ClientStatus {
+  LIVE = "LIVE",
+  RESELL = "RESELL",
+  REVIVED = "REVIVED",
+  SUSPENDED = "SUSPENDED",
+  TERMINATED = "TERMINATED",
+  TRIAL = "TRIAL",
+}
+
+/**
+ * An enumeration.
+ */
+export enum ClientStatusEnum {
+  LIVE = "LIVE",
+  RESELL = "RESELL",
+  REVIVE = "REVIVE",
+  SUSPENDED = "SUSPENDED",
+  TERMINATED = "TERMINATED",
+  TRIAL = "TRIAL",
+}
+
+export enum ClientStatusFilterEnum {
+  LIVE = "LIVE",
+  RESELL = "RESELL",
+  REVIVE = "REVIVE",
+  SUSPENDED = "SUSPENDED",
+  TERMINATED = "TERMINATED",
+  TRIAL = "TRIAL",
+}
+
+/**
+ * An enumeration.
+ */
+export enum ClientStoreTypeEnum {
+  COCO = "COCO",
+  FOFO = "FOFO",
+}
+
+/**
+ * An enumeration.
+ */
+export enum ClientTierEnum {
+  TIER1 = "TIER1",
+  TIER2 = "TIER2",
+  TIER3 = "TIER3",
+}
+
+export enum CollectionPublished {
+  HIDDEN = "HIDDEN",
+  PUBLISHED = "PUBLISHED",
+}
+
+export enum CollectionSortField {
+  AVAILABILITY = "AVAILABILITY",
+  NAME = "NAME",
+  PRODUCT_COUNT = "PRODUCT_COUNT",
+  PUBLICATION_DATE = "PUBLICATION_DATE",
+}
+
+/**
+ * An enumeration.
+ */
+export enum ConfigurationTypeFieldEnum {
+  BOOLEAN = "BOOLEAN",
+  PASSWORD = "PASSWORD",
+  SECRET = "SECRET",
+  SECRETMULTILINE = "SECRETMULTILINE",
+  STRING = "STRING",
+}
+
+/**
+ * An enumeration.
+ */
+export enum CountryCode {
+  AD = "AD",
+  AE = "AE",
+  AF = "AF",
+  AG = "AG",
+  AI = "AI",
+  AL = "AL",
+  AM = "AM",
+  AO = "AO",
+  AQ = "AQ",
+  AR = "AR",
+  AS = "AS",
+  AT = "AT",
+  AU = "AU",
+  AW = "AW",
+  AX = "AX",
+  AZ = "AZ",
+  BA = "BA",
+  BB = "BB",
+  BD = "BD",
+  BE = "BE",
+  BF = "BF",
+  BG = "BG",
+  BH = "BH",
+  BI = "BI",
+  BJ = "BJ",
+  BL = "BL",
+  BM = "BM",
+  BN = "BN",
+  BO = "BO",
+  BQ = "BQ",
+  BR = "BR",
+  BS = "BS",
+  BT = "BT",
+  BV = "BV",
+  BW = "BW",
+  BY = "BY",
+  BZ = "BZ",
+  CA = "CA",
+  CC = "CC",
+  CD = "CD",
+  CF = "CF",
+  CG = "CG",
+  CH = "CH",
+  CI = "CI",
+  CK = "CK",
+  CL = "CL",
+  CM = "CM",
+  CN = "CN",
+  CO = "CO",
+  CR = "CR",
+  CU = "CU",
+  CV = "CV",
+  CW = "CW",
+  CX = "CX",
+  CY = "CY",
+  CZ = "CZ",
+  DE = "DE",
+  DJ = "DJ",
+  DK = "DK",
+  DM = "DM",
+  DO = "DO",
+  DZ = "DZ",
+  EC = "EC",
+  EE = "EE",
+  EG = "EG",
+  EH = "EH",
+  ER = "ER",
+  ES = "ES",
+  ET = "ET",
+  EU = "EU",
+  FI = "FI",
+  FJ = "FJ",
+  FK = "FK",
+  FM = "FM",
+  FO = "FO",
+  FR = "FR",
+  GA = "GA",
+  GB = "GB",
+  GD = "GD",
+  GE = "GE",
+  GF = "GF",
+  GG = "GG",
+  GH = "GH",
+  GI = "GI",
+  GL = "GL",
+  GM = "GM",
+  GN = "GN",
+  GP = "GP",
+  GQ = "GQ",
+  GR = "GR",
+  GS = "GS",
+  GT = "GT",
+  GU = "GU",
+  GW = "GW",
+  GY = "GY",
+  HK = "HK",
+  HM = "HM",
+  HN = "HN",
+  HR = "HR",
+  HT = "HT",
+  HU = "HU",
+  ID = "ID",
+  IE = "IE",
+  IL = "IL",
+  IM = "IM",
+  IN = "IN",
+  IO = "IO",
+  IQ = "IQ",
+  IR = "IR",
+  IS = "IS",
+  IT = "IT",
+  JE = "JE",
+  JM = "JM",
+  JO = "JO",
+  JP = "JP",
+  KE = "KE",
+  KG = "KG",
+  KH = "KH",
+  KI = "KI",
+  KM = "KM",
+  KN = "KN",
+  KP = "KP",
+  KR = "KR",
+  KW = "KW",
+  KY = "KY",
+  KZ = "KZ",
+  LA = "LA",
+  LB = "LB",
+  LC = "LC",
+  LI = "LI",
+  LK = "LK",
+  LR = "LR",
+  LS = "LS",
+  LT = "LT",
+  LU = "LU",
+  LV = "LV",
+  LY = "LY",
+  MA = "MA",
+  MC = "MC",
+  MD = "MD",
+  ME = "ME",
+  MF = "MF",
+  MG = "MG",
+  MH = "MH",
+  MK = "MK",
+  ML = "ML",
+  MM = "MM",
+  MN = "MN",
+  MO = "MO",
+  MP = "MP",
+  MQ = "MQ",
+  MR = "MR",
+  MS = "MS",
+  MT = "MT",
+  MU = "MU",
+  MV = "MV",
+  MW = "MW",
+  MX = "MX",
+  MY = "MY",
+  MZ = "MZ",
+  NA = "NA",
+  NC = "NC",
+  NE = "NE",
+  NF = "NF",
+  NG = "NG",
+  NI = "NI",
+  NL = "NL",
+  NO = "NO",
+  NP = "NP",
+  NR = "NR",
+  NU = "NU",
+  NZ = "NZ",
+  OM = "OM",
+  PA = "PA",
+  PE = "PE",
+  PF = "PF",
+  PG = "PG",
+  PH = "PH",
+  PK = "PK",
+  PL = "PL",
+  PM = "PM",
+  PN = "PN",
+  PR = "PR",
+  PS = "PS",
+  PT = "PT",
+  PW = "PW",
+  PY = "PY",
+  QA = "QA",
+  RE = "RE",
+  RO = "RO",
+  RS = "RS",
+  RU = "RU",
+  RW = "RW",
+  SA = "SA",
+  SB = "SB",
+  SC = "SC",
+  SD = "SD",
+  SE = "SE",
+  SG = "SG",
+  SH = "SH",
+  SI = "SI",
+  SJ = "SJ",
+  SK = "SK",
+  SL = "SL",
+  SM = "SM",
+  SN = "SN",
+  SO = "SO",
+  SR = "SR",
+  SS = "SS",
+  ST = "ST",
+  SV = "SV",
+  SX = "SX",
+  SY = "SY",
+  SZ = "SZ",
+  TC = "TC",
+  TD = "TD",
+  TF = "TF",
+  TG = "TG",
+  TH = "TH",
+  TJ = "TJ",
+  TK = "TK",
+  TL = "TL",
+  TM = "TM",
+  TN = "TN",
+  TO = "TO",
+  TR = "TR",
+  TT = "TT",
+  TV = "TV",
+  TW = "TW",
+  TZ = "TZ",
+  UA = "UA",
+  UG = "UG",
+  UM = "UM",
+  US = "US",
+  UY = "UY",
+  UZ = "UZ",
+  VA = "VA",
+  VC = "VC",
+  VE = "VE",
+  VG = "VG",
+  VI = "VI",
+  VN = "VN",
+  VU = "VU",
+  WF = "WF",
+  WS = "WS",
+  YE = "YE",
+  YT = "YT",
+  ZA = "ZA",
+  ZM = "ZM",
+  ZW = "ZW",
+}
+
+/**
+ * An enumeration.
+ */
+export enum CreateReviewCSVErrorCode {
+  INVALID = "INVALID",
+  INVALID_FILE_FORMAT = "INVALID_FILE_FORMAT",
+  INVALID_IMAGE_FORMAT = "INVALID_IMAGE_FORMAT",
+  NOT_FOUND = "NOT_FOUND",
+}
+
+export enum CustomerSource {
+  CUSTOMER_CALL = "CUSTOMER_CALL",
+  MOBILE_POS = "MOBILE_POS",
+  WALK_IN_CUSTOMER = "WALK_IN_CUSTOMER",
+  WHATSAPP_BOT = "WHATSAPP_BOT",
+  // RUNNER_APP = "RUNNER_APP",
+}
+
+/**
+ * An enumeration.
+ */
+export enum CustomerSourceType {
+  DIRECT = "DIRECT",
+  REFERRAL = "REFERRAL",
+  SIGNUP = "SIGNUP",
+}
+
+/**
+ * An enumeration.
+ */
+export enum DaysOfWeek {
+  Sunday = "Sunday",
+  Monday = "Monday",
+  Tuesday = "Tuesday",
+  Wednesday = "Wednesday",
+  Thursday = "Thursday",
+  Friday = "Friday",
+  Saturday = "Saturday",
+}
+
+/**
+ * An enumeration.
+ */
+export enum DimensionUnitsEnum {
+  FT = "FT",
+  IN = "IN",
+  M = "M",
+  MI = "MI",
+  YD = "YD",
+}
+
+/**
+ * An enumeration.
+ */
+export enum DiscountErrorCode {
+  ALREADY_EXISTS = "ALREADY_EXISTS",
+  GRAPHQL_ERROR = "GRAPHQL_ERROR",
+  INVALID = "INVALID",
+  NOT_FOUND = "NOT_FOUND",
+  REQUIRED = "REQUIRED",
+  UNIQUE = "UNIQUE",
+}
+
+export enum DiscountStatusEnum {
+  ACTIVE = "ACTIVE",
+  EXPIRED = "EXPIRED",
+  SCHEDULED = "SCHEDULED",
+}
+
+export enum DiscountValueTypeEnum {
+  FIXED = "FIXED",
+  PERCENTAGE = "PERCENTAGE",
+}
+
+/**
+ * An enumeration.
+ */
+export enum DropOffErrorCode {
+  INVALID = "INVALID",
+  NOT_FOUND = "NOT_FOUND",
+}
+
+/**
+ * An enumeration.
+ */
+
+export enum DropOffActionsEnum {
+    ASSIGN_RUNNER = "ASSIGN_RUNNER",
+    REASSIGN_RUNNER = "REASSIGN_RUNNER",
+    RESCHEDULE = "RESCHEDULE",
+    COMPLETE = "COMPLETE",
+    VIEW_CUSTOMER = "VIEW_CUSTOMER"
+}
+
+export enum DropOffStatus {
+  CANCELLED = "CANCELLED",
+  COMPLETED = "COMPLETED",
+  PENDING = "PENDING",
+  SCHEDULED = "SCHEDULED",
+}
+
+export enum DropOffStatusFilter {
+  CANCELLED = "CANCELLED",
+  COMPLETED = "COMPLETED",
+  PENDING = "PENDING",
+  SCHEDULED = "SCHEDULED",
+}
+
+/**
+ * An enumeration.
+ */
+export enum DropOffStatusInputEnum {
+  CANCELlED = "CANCELlED",
+  COMPLETED = "COMPLETED",
+  PENDING = "PENDING",
+  SCHEDULED = "SCHEDULED",
+}
+
+/**
+ * An enumeration.
+ */
+export enum EmailTemplateCode {
+  INVALID = "INVALID",
+  INVALID_EMAIL = "INVALID_EMAIL",
+}
+
+export enum EmailTemplateOrderField {
+  CREATED_DATE = "CREATED_DATE",
+  UPDATED_DATE = "UPDATED_DATE",
+}
+
+/**
+ * An enumeration.
+ */
+export enum ExportErrorCode {
+  CLIENT_NOT_FOUND = "CLIENT_NOT_FOUND",
+  INVALID = "INVALID",
+  NOT_FOUND = "NOT_FOUND",
+  REQUIRED = "REQUIRED",
+}
+
+export enum ExportFileSortField {
+  CREATED_AT = "CREATED_AT",
+  STATUS = "STATUS",
+  UPDATED_AT = "UPDATED_AT",
+}
+
+export enum ExportScope {
+  ALL = "ALL",
+  FILTER = "FILTER",
+  IDS = "IDS",
+}
+
+export enum FeatureInputEnum {
+  FARZIWALLET = "FARZIWALLET",
+  GENERIC_FORM = "GENERIC_FORM",
+}
+
+/**
+ * An enumeration.
+ */
+export enum FileTypesEnum {
+  CSV = "CSV",
+  XLSX = "XLSX",
+}
+
+/**
+ * An enumeration.
+ */
+export enum FrequencyStatusInput {
+  ACTIVE = "ACTIVE",
+  CANCELLED = "CANCELLED",
+  PAUSED = "PAUSED",
+}
+
+/**
+ * An enumeration.
+ */
+export enum FrequencyTypeInputEnum {
+  ALTERNATE_DAYS = "ALTERNATE_DAYS",
+  ONCE_A_WEEK = "ONCE_A_WEEK",
+  TWICE_A_WEEK = "TWICE_A_WEEK",
+}
+
+/**
+ * An enumeration.
+ */
+export enum FulfillmentStatus {
+  CANCELED = "CANCELED",
+  FULFILLED = "FULFILLED",
+}
+
+export enum GarmentOrderField {
+  CATEGORY = "CATEGORY",
+}
+
+export enum GarmentTypeFilterEnum {
+  Base = "Base",
+  Reference = "Reference",
+}
+
+export enum PackageCartTypeEnum{
+  CustomerPackage = "CustomerPackage",
+  PopularPackage = "PopularPackage",
+  ExpiredCustomerPackage = "ExpiredCustomerPackage",
+  UnpopularPackages= "UnpopularPackages"
+}
+
+export enum PackageActionsTypeEnum{
+  APPLY = 'APPLY',
+  BUY = 'BUY',
+  RECHARGE = 'RECHARGE',
+  ADJUST = 'ADJUST'
+}
+/**
+ * An enumeration.
+ */
+export enum GarmentTypeInputEnum {
+  Base = "Base",
+  Reference = "Reference",
+}
+
+/**
+ * An enumeration.
+ */
+export enum GarmentsErrorCode {
+  INVALID = "INVALID",
+  NOT_FOUND = "NOT_FOUND",
+  REQUIRED = "REQUIRED",
+  UNIQUE = "UNIQUE",
+}
+
+export enum Gender {
+  FEMALE = "FEMALE",
+  MALE = "MALE",
+  OTHER = "OTHER",
+}
+
+/**
+ * An enumeration.
+ */
+export enum IntervalSchedulePeriod {
+  DAYS = "DAYS",
+  HOURS = "HOURS",
+  MICROSECONDS = "MICROSECONDS",
+  MINUTES = "MINUTES",
+  SECONDS = "SECONDS",
+}
+
+/**
+ * An enumeration.
+ */
+export enum InvoiceErrorCode {
+  EMAIL_NOT_SET = "EMAIL_NOT_SET",
+  INVALID_STATUS = "INVALID_STATUS",
+  NOT_FOUND = "NOT_FOUND",
+  NOT_READY = "NOT_READY",
+  NUMBER_NOT_SET = "NUMBER_NOT_SET",
+  REQUIRED = "REQUIRED",
+  URL_NOT_SET = "URL_NOT_SET",
+}
+
+/**
+ * An enumeration.
+ */
+export enum JobStatusEnum {
+  DELETED = "DELETED",
+  FAILED = "FAILED",
+  PENDING = "PENDING",
+  SUCCESS = "SUCCESS",
+}
+
+/**
+ * An enumeration.
+ */
+export enum LanguageCodeEnum {
+  AR = "AR",
+  AZ = "AZ",
+  BG = "BG",
+  BN = "BN",
+  CA = "CA",
+  CS = "CS",
+  DA = "DA",
+  DE = "DE",
+  EL = "EL",
+  EN = "EN",
+  ES = "ES",
+  ES_CO = "ES_CO",
+  ET = "ET",
+  FA = "FA",
+  FI = "FI",
+  FR = "FR",
+  HI = "HI",
+  HU = "HU",
+  HY = "HY",
+  ID = "ID",
+  IS = "IS",
+  IT = "IT",
+  JA = "JA",
+  KA = "KA",
+  KM = "KM",
+  KO = "KO",
+  LT = "LT",
+  MN = "MN",
+  MY = "MY",
+  NB = "NB",
+  NL = "NL",
+  PL = "PL",
+  PT = "PT",
+  PT_BR = "PT_BR",
+  RO = "RO",
+  RU = "RU",
+  SK = "SK",
+  SL = "SL",
+  SQ = "SQ",
+  SR = "SR",
+  SV = "SV",
+  SW = "SW",
+  TA = "TA",
+  TH = "TH",
+  TR = "TR",
+  UK = "UK",
+  VI = "VI",
+  ZH_HANS = "ZH_HANS",
+  ZH_HANT = "ZH_HANT",
+}
+
+/**
+ * An enumeration.
+ */
+export enum MeasurementUnitEnum {
+  LengthxBreadth = "LengthxBreadth",
+  PerPanel = "PerPanel",
+  PerPiece = "PerPiece",
+  PerWeight = "PerWeight",
+}
+
+export enum MeasurementUnitFilterEnum {
+  LengthxBreadth = "LengthxBreadth",
+  PerPanel = "PerPanel",
+  PerPiece = "PerPiece",
+  PerWeight = "PerWeight",
+}
+
+/**
+ * An enumeration.
+ */
+export enum MenuErrorCode {
+  CANNOT_ASSIGN_NODE = "CANNOT_ASSIGN_NODE",
+  GRAPHQL_ERROR = "GRAPHQL_ERROR",
+  INVALID = "INVALID",
+  INVALID_MENU_ITEM = "INVALID_MENU_ITEM",
+  NOT_FOUND = "NOT_FOUND",
+  NO_MENU_ITEM_PROVIDED = "NO_MENU_ITEM_PROVIDED",
+  REQUIRED = "REQUIRED",
+  TOO_MANY_MENU_ITEMS = "TOO_MANY_MENU_ITEMS",
+  UNIQUE = "UNIQUE",
+}
+
+export enum MenuSortField {
+  ITEMS_COUNT = "ITEMS_COUNT",
+  NAME = "NAME",
+}
+
+/**
+ * An enumeration.
+ */
+export enum MetadataErrorCode {
+  GRAPHQL_ERROR = "GRAPHQL_ERROR",
+  INVALID = "INVALID",
+  NOT_FOUND = "NOT_FOUND",
+  REQUIRED = "REQUIRED",
+}
+
+export enum OrderAction {
+  CAPTURE = "CAPTURE",
+  MARK_AS_PAID = "MARK_AS_PAID",
+  REFUND = "REFUND",
+  VOID = "VOID",
+}
+
+export enum OrderDirection {
+  ASC = "ASC",
+  DESC = "DESC",
+}
+
+export enum ServiceOrderField{
+  ORDER = 'order'
+}
+
+/**
+ * An enumeration.
+ */
+export enum OrderErrorCode {
+  BILLING_ADDRESS_NOT_SET = "BILLING_ADDRESS_NOT_SET",
+  CANNOT_CANCEL_FULFILLMENT = "CANNOT_CANCEL_FULFILLMENT",
+  CANNOT_CANCEL_ORDER = "CANNOT_CANCEL_ORDER",
+  CANNOT_DELETE = "CANNOT_DELETE",
+  CANNOT_REFUND = "CANNOT_REFUND",
+  CAPTURE_INACTIVE_PAYMENT = "CAPTURE_INACTIVE_PAYMENT",
+  DUPLICATED_INPUT_ITEM = "DUPLICATED_INPUT_ITEM",
+  FULFILL_ORDER_LINE = "FULFILL_ORDER_LINE",
+  GRAPHQL_ERROR = "GRAPHQL_ERROR",
+  INSUFFICIENT_STOCK = "INSUFFICIENT_STOCK",
+  INVALID = "INVALID",
+  NOT_EDITABLE = "NOT_EDITABLE",
+  NOT_FOUND = "NOT_FOUND",
+  ORDER_NO_SHIPPING_ADDRESS = "ORDER_NO_SHIPPING_ADDRESS",
+  PAYMENT_ERROR = "PAYMENT_ERROR",
+  PAYMENT_MISSING = "PAYMENT_MISSING",
+  PRODUCT_NOT_PUBLISHED = "PRODUCT_NOT_PUBLISHED",
+  PRODUCT_UNAVAILABLE_FOR_PURCHASE = "PRODUCT_UNAVAILABLE_FOR_PURCHASE",
+  REQUIRED = "REQUIRED",
+  SHIPPING_METHOD_NOT_APPLICABLE = "SHIPPING_METHOD_NOT_APPLICABLE",
+  SHIPPING_METHOD_REQUIRED = "SHIPPING_METHOD_REQUIRED",
+  TAX_ERROR = "TAX_ERROR",
+  UNIQUE = "UNIQUE",
+  VOID_INACTIVE_PAYMENT = "VOID_INACTIVE_PAYMENT",
+  ZERO_QUANTITY = "ZERO_QUANTITY",
+}
+
+/**
+ * An enumeration.
+ */
+export enum OrderEventsEmailsEnum {
+  DIGITAL_LINKS = "DIGITAL_LINKS",
+  FULFILLMENT_CONFIRMATION = "FULFILLMENT_CONFIRMATION",
+  ORDER_CANCEL = "ORDER_CANCEL",
+  ORDER_CONFIRMATION = "ORDER_CONFIRMATION",
+  ORDER_REFUND = "ORDER_REFUND",
+  PAYMENT_CONFIRMATION = "PAYMENT_CONFIRMATION",
+  SHIPPING_CONFIRMATION = "SHIPPING_CONFIRMATION",
+  TRACKING_UPDATED = "TRACKING_UPDATED",
+}
+
+/**
+ * An enumeration.
+ */
+export enum OrderEventsEnum {
+  CANCELED = "CANCELED",
+  DRAFT_ADDED_PRODUCTS = "DRAFT_ADDED_PRODUCTS",
+  DRAFT_CREATED = "DRAFT_CREATED",
+  DRAFT_REMOVED_PRODUCTS = "DRAFT_REMOVED_PRODUCTS",
+  EMAIL_SENT = "EMAIL_SENT",
+  EXTERNAL_ORDER_ERROR = "EXTERNAL_ORDER_ERROR",
+  EXTERNAL_SERVICE_NOTIFICATION = "EXTERNAL_SERVICE_NOTIFICATION",
+  FULFILLMENT_CANCELED = "FULFILLMENT_CANCELED",
+  FULFILLMENT_FULFILLED_ITEMS = "FULFILLMENT_FULFILLED_ITEMS",
+  FULFILLMENT_RESTOCKED_ITEMS = "FULFILLMENT_RESTOCKED_ITEMS",
+  INVOICE_GENERATED = "INVOICE_GENERATED",
+  INVOICE_REQUESTED = "INVOICE_REQUESTED",
+  INVOICE_SENT = "INVOICE_SENT",
+  INVOICE_UPDATED = "INVOICE_UPDATED",
+  NOTE_ADDED = "NOTE_ADDED",
+  ORDER_EDITED = "ORDER_EDITED",
+  ORDER_FULLY_PAID = "ORDER_FULLY_PAID",
+  ORDER_MARKED_AS_PAID = "ORDER_MARKED_AS_PAID",
+  OTHER = "OTHER",
+  OVERSOLD_ITEMS = "OVERSOLD_ITEMS",
+  PAYMENT_AUTHORIZED = "PAYMENT_AUTHORIZED",
+  PAYMENT_CAPTURED = "PAYMENT_CAPTURED",
+  PAYMENT_FAILED = "PAYMENT_FAILED",
+  PAYMENT_REFUNDED = "PAYMENT_REFUNDED",
+  PAYMENT_VOIDED = "PAYMENT_VOIDED",
+  PLACED = "PLACED",
+  PLACED_FROM_DRAFT = "PLACED_FROM_DRAFT",
+  TRACKING_UPDATED = "TRACKING_UPDATED",
+  UPDATED_ADDRESS = "UPDATED_ADDRESS",
+}
+
+export enum OrderSortField {
+  NUMBER = "NUMBER",                  // Sort orders by number
+  DELIVERY_DATE = "DELIVERY_DATE",    // Sort orders by delivery date
+  CREATION_DATE = "CREATION_DATE",    // Sort orders by creation date
+  CUSTOMER = "CUSTOMER",              // Sort orders by customer
+  PAYMENT = "PAYMENT",                // Sort orders by payment
+  FULFILLMENT_STATUS = "FULFILLMENT_STATUS",  // Sort orders by fulfillment status
+  DROPOFF_UPDATED_AT = "DROPOFF_UPDATED_AT",
+  TOTAL = "TOTAL",                    // Sort orders by total
+  TOTAL_GARMENTS = "TOTAL_GARMENTS",  // Sort orders by total garments
+  STATUS = "STATUS",                  // Sort orders by status
+  TOTAL_NET_AMOUNT = "TOTAL_NET_AMOUNT", // Sort orders by total net amount
+  SERVICE = "SERVICE"                 // Sort orders by service
+}
+export enum OrderAction {
+  ACCEPT_PAYMENT = "ACCEPT_PAYMENT",             // Represents the accept payment action
+  GENERATE_QR_TAG = "GENERATE_QR_TAG",           // Represents generate QR tag action
+  EDIT_ORDER_DETAILS = "EDIT_ORDER_DETAILS",     // Represents an edit order details action
+  VIEW_ORDER_HISTORY = "VIEW_ORDER_HISTORY",     // Represents a view order history action
+  MARK_AS_DELIVERED = "MARK_AS_DELIVERED",       // Represents a mark as delivered action
+  CANCEL = "CANCEL",                             // Represents a cancel action                             // Represents a return action
+}
+
+export enum MODES {
+  ONCE_IN_A_WEEK = 'ONCE_IN_A_WEEK',
+  ALTERNATE_DAYS = 'ALTERNATE_DAYS',
+  TWICE_IN_A_WEEK = 'TWICE_IN_A_WEEK',
+}
+
+export enum OrderLineAction {
+  GENERATE_QR_TAG = "GENERATE_QR_TAG",
+  MARK_AS_READY = "MARK_AS_READY",
+  RETURN = "RETURN",
+}
+
+export enum OrderLineStatusEnum {
+  IN_PROCESS = "IN_PROCESS",
+  AT_WORKSHOP = "AT_WORKSHOP",
+  READY = "READY",
+  UNPROCESSED = "UNPROCESSED",
+  DELIVERED = "DELIVERED",
+  RETURNED = "RETURNED"
+}
+
+export enum AnalyticServicesEnum {
+  LAUNDRY = 'LAUNDRY',
+  SHOES = 'SHOES',
+  DRY_CLEANING = 'DRY_CLEANING'
+}
+
+export enum OrderStatus {
+  CANCELED = "CANCELED",
+  DISCARDED = "DISCARDED",
+  DRAFT = "DRAFT",
+  IN_PROCESS = "IN_PROCESS",
+  FULFILLED = "FULFILLED",
+  AT_WORKSHOP = "AT_WORKSHOP",
+  PARTIALLY_FULFILLED = "PARTIALLY_FULFILLED",
+  UNFULFILLED = "UNFULFILLED",
+  UNPROCESSED = "UNPROCESSED",
+  RETURNED = "RETURNED",
+  DELIVERED = "DELIVERED",
+  READY = "READY",
+  PARTIALLY_READY="PARTIALLY_READY",
+  PARTIALLY_DELIVERED="PARTIALLY_DELIVERED"
+
+}
+
+export enum OrderStatusFilter {
+  IN_PROCESS = "IN_PROCESS",
+  READY = "READY",
+  PARTIALLY_READY = "PARTIALLY_READY",
+  AT_WORKSHOP = "AT_WORKSHOP",
+  DELIVERED_PAYMENT_DONE = "DELIVERED_PAYMENT_DONE",
+  DELIVERED_PENDING_PAYMENT = "DELIVERED_PENDING_PAYMENT",
+  PARTIALLY_DELIVERED = "PARTIALLY_DELIVERED",
+  DELIVERED = "DELIVERED",
+  CANCELED = "CANCELED",
+}
+
+/**
+ * An enumeration.
+ */
+export enum PackagingTypeInputEnum {
+  Fold = "Fold",
+  Hanger = "Hanger",
+}
+
+export enum PackageTypesEnum {
+  DEFAULT = "DEFAULT",
+  SERVICE = "SERVICE",
+  GARMENT = "GARMENT",
+  MULTI_SERVICE = "MULTI_SERVICE",
+  DISCOUNT_AND_SERVICE = "DISCOUNT_AND_SERVICE",
+  DISCOUNT_AND_VOUCHER = "DISCOUNT_AND_VOUCHER",
+  UNPAID = "UNPAID",
+}
+
+/**
+ * An enumeration.
+ */
+export enum PageErrorCode {
+  GRAPHQL_ERROR = "GRAPHQL_ERROR",
+  INVALID = "INVALID",
+  NOT_FOUND = "NOT_FOUND",
+  REQUIRED = "REQUIRED",
+  UNIQUE = "UNIQUE",
+}
+
+export enum PageSortField {
+  CREATION_DATE = "CREATION_DATE",
+  PUBLICATION_DATE = "PUBLICATION_DATE",
+  SLUG = "SLUG",
+  TITLE = "TITLE",
+  VISIBILITY = "VISIBILITY",
+}
+
+/**
+ * An enumeration.
+ */
+export enum PaymentChargeStatusEnum {
+  CANCELLED = "CANCELLED",
+  FULLY_CHARGED = "FULLY_CHARGED",
+  FULLY_REFUNDED = "FULLY_REFUNDED",
+  NOT_CHARGED = "NOT_CHARGED",
+  PARTIALLY_CHARGED = "PARTIALLY_CHARGED",
+  PARTIALLY_REFUNDED = "PARTIALLY_REFUNDED",
+  PENDING = "PENDING",
+  REFUSED = "REFUSED",
+}
+
+/**
+ * An enumeration.
+ */
+export enum PaymentErrorCode {
+  BILLING_ADDRESS_NOT_SET = "BILLING_ADDRESS_NOT_SET",
+  GRAPHQL_ERROR = "GRAPHQL_ERROR",
+  INVALID = "INVALID",
+  INVALID_SHIPPING_METHOD = "INVALID_SHIPPING_METHOD",
+  NOT_FOUND = "NOT_FOUND",
+  NOT_SUPPORTED_GATEWAY = "NOT_SUPPORTED_GATEWAY",
+  PARTIAL_PAYMENT_NOT_ALLOWED = "PARTIAL_PAYMENT_NOT_ALLOWED",
+  PAYMENT_ERROR = "PAYMENT_ERROR",
+  REQUIRED = "REQUIRED",
+  SHIPPING_ADDRESS_NOT_SET = "SHIPPING_ADDRESS_NOT_SET",
+  SHIPPING_METHOD_NOT_SET = "SHIPPING_METHOD_NOT_SET",
+  UNIQUE = "UNIQUE",
+}
+
+/**
+ * An enumeration.
+ */
+export enum PeriodicTaskErrorCode {
+  INVALID = "INVALID",
+  TASK_NAME_ALREADY_EXISTS = "TASK_NAME_ALREADY_EXISTS",
+  TASK_NAME_NOT_FOUND = "TASK_NAME_NOT_FOUND",
+}
+
+/**
+ * An enumeration.
+ */
+
+export enum PermissionEnum {
+  MANAGE_USERS = "MANAGE_USERS",
+  MANAGE_STAFF = "MANAGE_STAFF",
+  MANAGE_SERVICE_ACCOUNTS = "MANAGE_SERVICE_ACCOUNTS",
+  MANAGE_APPS = "MANAGE_APPS",
+  MANAGE_DISCOUNTS = "MANAGE_DISCOUNTS",
+  MANAGE_PLUGINS = "MANAGE_PLUGINS",
+  MANAGE_GIFT_CARD = "MANAGE_GIFT_CARD",
+  MANAGE_MENUS = "MANAGE_MENUS",
+  MANAGE_ORDERS = "MANAGE_ORDERS",
+  MANAGE_PAGES = "MANAGE_PAGES",
+  MANAGE_BLOGS = "MANAGE_BLOGS",
+  MANAGE_FARZIWALLETPOINTSREDEMPTIONVOUCHERS = "MANAGE_FARZIWALLETPOINTSREDEMPTIONVOUCHERS",
+  MANAGE_PRODUCTS = "MANAGE_PRODUCTS",
+  MANAGE_CLIENTS = "MANAGE_CLIENTS",
+  MANAGE_PRODUCT_TYPES_AND_ATTRIBUTES = "MANAGE_PRODUCT_TYPES_AND_ATTRIBUTES",
+  MANAGE_SHIPPING = "MANAGE_SHIPPING",
+  MANAGE_SETTINGS = "MANAGE_SETTINGS",
+  MANAGE_TRANSLATIONS = "MANAGE_TRANSLATIONS",
+  MANAGE_CHECKOUTS = "MANAGE_CHECKOUTS",
+  MANAGE_PICKUPS = "MANAGE_PICKUPS",
+  MANAGE_PACKAGES = "MANAGE_PACKAGES",
+  MANAGE_DROPOFFS = "MANAGE_DROPOFFS",
+  MANAGE_TERRITORY = "MANAGE_TERRITORY",
+  MANAGE_ACTIVE_TERRITORY = "MANAGE_ACTIVE_TERRITORY",
+  MANAGE_RUNNER = "MANAGE_RUNNER",
+  MANAGE_HOLIDAYS = "MANAGE_HOLIDAYS",
+  MANAGE_GARMENTS = "MANAGE_GARMENTS",
+  MANAGE_SERVICES = "MANAGE_SERVICES",
+  PROFILE_VIEW = "PROFILE_VIEW"
+}
+
+export enum TerritoryEventAction {
+  CREATED = "CREATED",
+  UPDATED = "UPDATED",
+  ADD_POLYGON = "ADD_POLYGON",
+  EDIT_POLYGON = "EDIT_POLYGON",
+  DELETE_POLYGON = "DELETE_POLYGON",
+  ASSIGNED_POLYGON = "ASSIGNED_POLYGON",
+  UNASSIGNED_POLYGON = "UNASSIGNED_POLYGON",
+  APPROVE_DRAFT = "APPROVE_DRAFT",
+  DIVIDE_POLYGON = "DIVIDE_POLYGON",
+  OTHER = "OTHER",
+}
+
+
+
+/**
+ * An enumeration.
+ */
+export enum PermissionGroupErrorCode {
+  ASSIGN_NON_STAFF_MEMBER = "ASSIGN_NON_STAFF_MEMBER",
+  CANNOT_REMOVE_FROM_LAST_GROUP = "CANNOT_REMOVE_FROM_LAST_GROUP",
+  DUPLICATED_INPUT_ITEM = "DUPLICATED_INPUT_ITEM",
+  LEFT_NOT_MANAGEABLE_PERMISSION = "LEFT_NOT_MANAGEABLE_PERMISSION",
+  OUT_OF_SCOPE_PERMISSION = "OUT_OF_SCOPE_PERMISSION",
+  OUT_OF_SCOPE_USER = "OUT_OF_SCOPE_USER",
+  REQUIRED = "REQUIRED",
+  UNIQUE = "UNIQUE",
+}
+
+export enum PackagesPackageType {
+  DEFAULT="DEFAULT",
+  SERVICE="SERVICE",
+  GARMENT="GARMENT",
+  MULTI_SERVICE="MULTI_SERVICE",
+  DISCOUNT_AND_SERVICE="DISCOUNT_AND_SERVICE",
+  DISCOUNT_AND_VOUCHER="DISCOUNT_AND_VOUCHER",
+  UNPAID="UNPAID"
+  }
+  
+
+export enum PermissionGroupSortField {
+  NAME = "NAME",
+}
+
+export enum PickStatusFilter {
+  BILL_GENERATED = "BILL_GENERATED",
+  CANCELLED = "CANCELLED",
+  COMPLETED = "COMPLETED",
+  PICKED = "PICKED",
+  RESCHEDULED = "RESCHEDULED",
+  SCHEDULED = "SCHEDULED",
+}
+export enum AllPickDropOffStatusFilter {
+  CANCELLED = "CANCELLED",
+  COMPLETED = "COMPLETED",
+  PICKED = "PICKED",
+  RESCHEDULED = "RESCHEDULED",
+  SCHEDULED = "SCHEDULED",
+}
+
+/**
+ * An enumeration.
+ */
+export enum PickStatusInputEnum {
+  CANCELLED = "CANCELLED",
+  COMPLETED = "COMPLETED",
+  PICKED = "PICKED",
+  RESCHEDULED = "RESCHEDULED",
+  SCHEDULED = "SCHEDULED",
+}
+
+/**
+ * An enumeration.
+ */
+export enum PickUpErrorCode {
+  INVALID = "INVALID",
+}
+
+export enum PickUpSourceInputEnum{
+  APP = "APP",
+  STORE_MANAGER = "STORE_MANAGER",
+  SUPER_ADMIN = "SUPER_ADMIN"
+}
+
+/**
+ * An enumeration.
+ */
+export enum PickUpStatus {
+  CANCELLED = "CANCELLED",
+  COMPLETED = "COMPLETED",
+  PICKED = "PICKED",
+  RESCHEDULED = "RESCHEDULED",
+  SCHEDULED = "SCHEDULED",
+}
+
+
+/**
+ * An enumeration.
+ */
+export enum PluginErrorCode {
+  GRAPHQL_ERROR = "GRAPHQL_ERROR",
+  INVALID = "INVALID",
+  NOT_FOUND = "NOT_FOUND",
+  PLUGIN_MISCONFIGURED = "PLUGIN_MISCONFIGURED",
+  REQUIRED = "REQUIRED",
+  UNIQUE = "UNIQUE",
+}
+
+export enum PluginSortField {
+  IS_ACTIVE = "IS_ACTIVE",
+  NAME = "NAME",
+}
+
+export enum PickupSorterField {
+  DATE = "DATE",
+  UPDDATED_AT = "UPDATED_AT",
+}
+
+/**
+ * An enumeration.
+ */
+export enum PolygonsErrorCode {
+  INVALID = "INVALID",
+}
+
+/**
+ * An enumeration.
+ */
+export enum ProductErrorCode {
+  ALREADY_EXISTS = "ALREADY_EXISTS",
+  ATTRIBUTE_ALREADY_ASSIGNED = "ATTRIBUTE_ALREADY_ASSIGNED",
+  ATTRIBUTE_CANNOT_BE_ASSIGNED = "ATTRIBUTE_CANNOT_BE_ASSIGNED",
+  ATTRIBUTE_VARIANTS_DISABLED = "ATTRIBUTE_VARIANTS_DISABLED",
+  DUPLICATED_INPUT_ITEM = "DUPLICATED_INPUT_ITEM",
+  GRAPHQL_ERROR = "GRAPHQL_ERROR",
+  INVALID = "INVALID",
+  NOT_FOUND = "NOT_FOUND",
+  NOT_PRODUCTS_IMAGE = "NOT_PRODUCTS_IMAGE",
+  NOT_PRODUCTS_VARIANT = "NOT_PRODUCTS_VARIANT",
+  REQUIRED = "REQUIRED",
+  UNIQUE = "UNIQUE",
+  VARIANT_NO_DIGITAL_CONTENT = "VARIANT_NO_DIGITAL_CONTENT",
+}
+
+export enum ProductFieldEnum {
+  AVAILABLE_FOR_PURCHASE = "AVAILABLE_FOR_PURCHASE",
+  CATEGORY = "CATEGORY",
+  CHARGE_TAXES = "CHARGE_TAXES",
+  COLLECTIONS = "COLLECTIONS",
+  COST_PRICE = "COST_PRICE",
+  DESCRIPTION = "DESCRIPTION",
+  NAME = "NAME",
+  PRODUCT_IMAGES = "PRODUCT_IMAGES",
+  PRODUCT_TYPE = "PRODUCT_TYPE",
+  PRODUCT_WEIGHT = "PRODUCT_WEIGHT",
+  SEARCHABLE = "SEARCHABLE",
+  VARIANT_IMAGES = "VARIANT_IMAGES",
+  VARIANT_PRICE = "VARIANT_PRICE",
+  VARIANT_SKU = "VARIANT_SKU",
+  VARIANT_WEIGHT = "VARIANT_WEIGHT",
+  VISIBLE = "VISIBLE",
+}
+
+export enum ProductOrderField {
+  COLLECTION = "COLLECTION",
+  DATE = "DATE",
+  DEFAULT_VARIANT_PRICE = "DEFAULT_VARIANT_PRICE",
+  MINIMAL_PRICE = "MINIMAL_PRICE",
+  NAME = "NAME",
+  PRICE = "PRICE",
+  PUBLICATION_DATE = "PUBLICATION_DATE",
+  PUBLISHED = "PUBLISHED",
+  SEARCH_SOLD_SCORE = "SEARCH_SOLD_SCORE",
+  TYPE = "TYPE",
+}
+
+/**
+ * An enumeration.
+ */
+export enum ProductReviewErrorCode {
+  HASH_INVALID = "HASH_INVALID",
+  INVALID = "INVALID",
+  NOT_FOUND = "NOT_FOUND",
+  REQUIRED = "REQUIRED",
+}
+
+export enum ProductReviewOrderField {
+  ADMIN_REPLY = "ADMIN_REPLY",
+  CREATION_DATE = "CREATION_DATE",
+  HELPFUL = "HELPFUL",
+  PRODUCT_NAME = "PRODUCT_NAME",
+  PUBLICATION_DATE = "PUBLICATION_DATE",
+  PUBLISHED = "PUBLISHED",
+  RATING = "RATING",
+  USER_NAME = "USER_NAME",
+  VERIFIED = "VERIFIED",
+}
+
+export enum ProductTypeConfigurable {
+  CONFIGURABLE = "CONFIGURABLE",
+  SIMPLE = "SIMPLE",
+}
+
+export enum ProductTypeEnum {
+  DIGITAL = "DIGITAL",
+  SHIPPABLE = "SHIPPABLE",
+}
+
+export enum ProductTypeSortField {
+  DIGITAL = "DIGITAL",
+  NAME = "NAME",
+  SHIPPING_REQUIRED = "SHIPPING_REQUIRED",
+}
+
+export enum ReportingPeriod {
+  THIS_MONTH = "THIS_MONTH",
+  TODAY = "TODAY",
+}
+
+export enum ReportingPeriodV2 {
+  THIS_MONTH = "THIS_MONTH",
+  THIS_QUARTER = "THIS_QUARTER",
+  THIS_WEEK = "THIS_WEEK",
+  THIS_YEAR = "THIS_YEAR",
+  TODAY = "TODAY",
+  YESTERDAY = "YESTERDAY",
+}
+
+/**
+ * An enumeration.
+ */
+export enum RunnerAttendanceAttendance {
+  ABSENT = "ABSENT",
+  HALF_DAY = "HALF_DAY",
+  PRESENT = "PRESENT",
+}
+
+export enum RunnerAttendanceChoices {
+  ABSENT = "ABSENT",
+  HALF_DAY = "HALF_DAY",
+  PRESENT = "PRESENT",
+}
+
+/**
+ * An enumeration.
+ */
+export enum SaleType {
+  FIXED = "FIXED",
+  PERCENTAGE = "PERCENTAGE",
+}
+
+/**
+ * An enumeration.
+ */
+export enum ServiceChargeTypeEnum {
+  FLAT = "FLAT",
+  PERCENTAGE = "PERCENTAGE",
+}
+
+/**
+ * An enumeration.
+ */
+export enum ServiceErrorCode {
+  INVALID = "INVALID",
+  NOT_FOUND = "NOT_FOUND",
+  REQUIRED = "REQUIRED",
+  UNIQUE = "UNIQUE",
+}
+
+/**
+ * An enumeration.
+ */
+export enum ServiceTypeEnum {
+  PRIMARY = "PRIMARY",
+  SUBSERVICE = "SUBSERVICE",
+}
+
+export enum ServiceTypeFilterEnum {
+  PRIMARY = "PRIMARY",
+  SUB_SERVICE = "SUB_SERVICE",
+  TOP_UP = "TOP_UP",
+}
+
+/**
+ * An enumeration.
+ */
+export enum ServiceUnitsServiceType {
+  PRIMARY = "PRIMARY",
+  SUB_SERVICE = "SUBSERVICE",
+  TOP_UP = "TOP_UP",
+}
+
+/**
+ * An enumeration.
+ */
+export enum ShippingErrorCode {
+  ALREADY_EXISTS = "ALREADY_EXISTS",
+  DUPLICATED_INPUT_ITEM = "DUPLICATED_INPUT_ITEM",
+  GRAPHQL_ERROR = "GRAPHQL_ERROR",
+  INVALID = "INVALID",
+  MAX_LESS_THAN_MIN = "MAX_LESS_THAN_MIN",
+  NOT_FOUND = "NOT_FOUND",
+  REQUIRED = "REQUIRED",
+  UNIQUE = "UNIQUE",
+}
+
+/**
+ * An enumeration.
+ */
+export enum ShippingMethodTypeEnum {
+  PRICE = "PRICE",
+  WEIGHT = "WEIGHT",
+}
+
+/**
+ * An enumeration.
+ */
+export enum ShiprocketStatusEnum {
+  DELIVERED = "DELIVERED",
+}
+
+/**
+ * An enumeration.
+ */
+export enum ShopErrorCode {
+  ALREADY_EXISTS = "ALREADY_EXISTS",
+  CANNOT_FETCH_TAX_RATES = "CANNOT_FETCH_TAX_RATES",
+  GRAPHQL_ERROR = "GRAPHQL_ERROR",
+  INVALID = "INVALID",
+  NOT_FOUND = "NOT_FOUND",
+  REQUIRED = "REQUIRED",
+  UNIQUE = "UNIQUE",
+}
+
+/**
+ * An enumeration.
+ */
+export enum SmsTemplateCode {
+  INVALID = "INVALID",
+  INVALID_SMS = "INVALID_SMS",
+}
+
+export enum SmsTemplateOrderField {
+  CREATED_DATE = "CREATED_DATE",
+  UPDATED_DATE = "UPDATED_DATE",
+}
+
+export enum StaffMemberStatus {
+  ACTIVE = "ACTIVE",
+  DEACTIVATED = "DEACTIVATED",
+}
+
+export enum StockAvailability {
+  IN_STOCK = "IN_STOCK",
+  OUT_OF_STOCK = "OUT_OF_STOCK",
+}
+
+/**
+ * An enumeration.
+ */
+export enum StockErrorCode {
+  ALREADY_EXISTS = "ALREADY_EXISTS",
+  GRAPHQL_ERROR = "GRAPHQL_ERROR",
+  INVALID = "INVALID",
+  NOT_FOUND = "NOT_FOUND",
+  REQUIRED = "REQUIRED",
+  UNIQUE = "UNIQUE",
+}
+
+/**
+ * An enumeration.
+ */
+export enum StoreSubscriptionStatus {
+  ACTIVE = "ACTIVE",
+  CANCELLED = "CANCELLED",
+  PAUSED = "PAUSED",
+}
+
+/**
+ * An enumeration.
+ */
+export enum StoreSubscriptionSubscriptionType {
+  ANNUAL = "ANNUAL",
+  HALFYEAR = "HALFYEAR",
+  QUARTER = "QUARTER",
+}
+
+/**
+ * An enumeration.
+ */
+export enum TagErrorCode {
+  INVALID_OBJECT_ID = "INVALID_OBJECT_ID",
+}
+
+export enum TagFilter {
+  AND = "AND",
+  OR = "OR",
+}
+
+/**
+ * An enumeration.
+ */
+export enum TaxRateType {
+  ACCOMMODATION = "ACCOMMODATION",
+  ADMISSION_TO_CULTURAL_EVENTS = "ADMISSION_TO_CULTURAL_EVENTS",
+  ADMISSION_TO_ENTERTAINMENT_EVENTS = "ADMISSION_TO_ENTERTAINMENT_EVENTS",
+  ADMISSION_TO_SPORTING_EVENTS = "ADMISSION_TO_SPORTING_EVENTS",
+  ADVERTISING = "ADVERTISING",
+  AGRICULTURAL_SUPPLIES = "AGRICULTURAL_SUPPLIES",
+  BABY_FOODSTUFFS = "BABY_FOODSTUFFS",
+  BIKES = "BIKES",
+  BOOKS = "BOOKS",
+  CHILDRENS_CLOTHING = "CHILDRENS_CLOTHING",
+  DOMESTIC_FUEL = "DOMESTIC_FUEL",
+  DOMESTIC_SERVICES = "DOMESTIC_SERVICES",
+  E_BOOKS = "E_BOOKS",
+  FOODSTUFFS = "FOODSTUFFS",
+  HOTELS = "HOTELS",
+  MEDICAL = "MEDICAL",
+  NEWSPAPERS = "NEWSPAPERS",
+  PASSENGER_TRANSPORT = "PASSENGER_TRANSPORT",
+  PHARMACEUTICALS = "PHARMACEUTICALS",
+  PROPERTY_RENOVATIONS = "PROPERTY_RENOVATIONS",
+  RESTAURANTS = "RESTAURANTS",
+  SOCIAL_HOUSING = "SOCIAL_HOUSING",
+  STANDARD = "STANDARD",
+  WATER = "WATER",
+  WINE = "WINE",
+}
+
+/**
+ * An enumeration.
+ */
+export enum TemplateMailType {
+  ANNIVERSARY_MESSAGE = "ANNIVERSARY_MESSAGE",
+  BALANCE_CREDIT = "BALANCE_CREDIT",
+  BALANCE_DEBIT = "BALANCE_DEBIT",
+  BIRTHDAY_MESSAGE = "BIRTHDAY_MESSAGE",
+  LOW_BALANCE = "LOW_BALANCE",
+  NEW_SIGNUP = "NEW_SIGNUP",
+  ORDER_CANCEL_CREDIT = "ORDER_CANCEL_CREDIT",
+  ORDER_CANCEL_DEBIT = "ORDER_CANCEL_DEBIT",
+  ORDER_CONFIRM = "ORDER_CONFIRM",
+  ORDER_CONFIRM_DEBIT = "ORDER_CONFIRM_DEBIT",
+  ORDER_DELIVERD = "ORDER_DELIVERD",
+  ORDER_FULFILLED = "ORDER_FULFILLED",
+  ORDER_RETURN_CREDIT = "ORDER_RETURN_CREDIT",
+  ORDER_RETURN_DEBIT = "ORDER_RETURN_DEBIT",
+  REFERRED_MESSAGE = "REFERRED_MESSAGE",
+  REFERRED_ORDER_CONFIRM = "REFERRED_ORDER_CONFIRM",
+  REFERRED_ORDER_FULFILLED = "REFERRED_ORDER_FULFILLED",
+  REFERRED_SIGNUP = "REFERRED_SIGNUP",
+  WALLET_BALANCE = "WALLET_BALANCE",
+  WALLET_POINT_EXPIRE = "WALLET_POINT_EXPIRE",
+}
+
+export enum TemplateMailTypeFilter {
+  ANNIVERSARY_MESSAGE = "ANNIVERSARY_MESSAGE",
+  BALANCE_CREDIT = "BALANCE_CREDIT",
+  BALANCE_DEBIT = "BALANCE_DEBIT",
+  BIRTHDAY_MESSAGE = "BIRTHDAY_MESSAGE",
+  LOW_BALANCE = "LOW_BALANCE",
+  NEW_SIGNUP = "NEW_SIGNUP",
+  ORDER_CANCEL_CREDIT = "ORDER_CANCEL_CREDIT",
+  ORDER_CANCEL_DEBIT = "ORDER_CANCEL_DEBIT",
+  ORDER_CONFIRM = "ORDER_CONFIRM",
+  ORDER_CONFIRM_DEBIT = "ORDER_CONFIRM_DEBIT",
+  ORDER_DELIVERD = "ORDER_DELIVERD",
+  ORDER_FULFILLED = "ORDER_FULFILLED",
+  ORDER_RETURN_CREDIT = "ORDER_RETURN_CREDIT",
+  ORDER_RETURN_DEBIT = "ORDER_RETURN_DEBIT",
+  REFERRED_MESSAGE = "REFERRED_MESSAGE",
+  REFERRED_ORDER_CONFIRM = "REFERRED_ORDER_CONFIRM",
+  REFERRED_ORDER_FULFILLED = "REFERRED_ORDER_FULFILLED",
+  REFERRED_SIGNUP = "REFERRED_SIGNUP",
+  WALLET_BALANCE = "WALLET_BALANCE",
+  WALLET_POINT_EXPIRE = "WALLET_POINT_EXPIRE",
+}
+
+/**
+ * An enumeration.
+ */
+export enum TemplateSmsType {
+  ANNIVERSARY_MESSAGE = "ANNIVERSARY_MESSAGE",
+  BALANCE_CREDIT = "BALANCE_CREDIT",
+  BALANCE_DEBIT = "BALANCE_DEBIT",
+  BIRTHDAY_MESSAGE = "BIRTHDAY_MESSAGE",
+  LOW_BALANCE = "LOW_BALANCE",
+  NEW_SIGNUP = "NEW_SIGNUP",
+  ORDER_CANCEL_CREDIT = "ORDER_CANCEL_CREDIT",
+  ORDER_CANCEL_DEBIT = "ORDER_CANCEL_DEBIT",
+  ORDER_CONFIRM = "ORDER_CONFIRM",
+  ORDER_CONFIRM_DEBIT = "ORDER_CONFIRM_DEBIT",
+  ORDER_DELIVERD = "ORDER_DELIVERD",
+  ORDER_FULFILLED = "ORDER_FULFILLED",
+  ORDER_RETURN_CREDIT = "ORDER_RETURN_CREDIT",
+  ORDER_RETURN_DEBIT = "ORDER_RETURN_DEBIT",
+  REFERRED_MESSAGE = "REFERRED_MESSAGE",
+  REFERRED_ORDER_CONFIRM = "REFERRED_ORDER_CONFIRM",
+  REFERRED_ORDER_FULFILLED = "REFERRED_ORDER_FULFILLED",
+  REFERRED_SIGNUP = "REFERRED_SIGNUP",
+  WALLET_BALANCE = "WALLET_BALANCE",
+  WALLET_POINT_EXPIRE = "WALLET_POINT_EXPIRE",
+}
+
+export enum TemplateSmsTypeFilter {
+  ANNIVERSARY_MESSAGE = "ANNIVERSARY_MESSAGE",
+  BALANCE_CREDIT = "BALANCE_CREDIT",
+  BALANCE_DEBIT = "BALANCE_DEBIT",
+  BIRTHDAY_MESSAGE = "BIRTHDAY_MESSAGE",
+  LOW_BALANCE = "LOW_BALANCE",
+  NEW_SIGNUP = "NEW_SIGNUP",
+  ORDER_CANCEL_CREDIT = "ORDER_CANCEL_CREDIT",
+  ORDER_CANCEL_DEBIT = "ORDER_CANCEL_DEBIT",
+  ORDER_CONFIRM = "ORDER_CONFIRM",
+  ORDER_CONFIRM_DEBIT = "ORDER_CONFIRM_DEBIT",
+  ORDER_DELIVERD = "ORDER_DELIVERD",
+  ORDER_FULFILLED = "ORDER_FULFILLED",
+  ORDER_RETURN_CREDIT = "ORDER_RETURN_CREDIT",
+  ORDER_RETURN_DEBIT = "ORDER_RETURN_DEBIT",
+  REFERRED_MESSAGE = "REFERRED_MESSAGE",
+  REFERRED_ORDER_CONFIRM = "REFERRED_ORDER_CONFIRM",
+  REFERRED_ORDER_FULFILLED = "REFERRED_ORDER_FULFILLED",
+  REFERRED_SIGNUP = "REFERRED_SIGNUP",
+  WALLET_BALANCE = "WALLET_BALANCE",
+  WALLET_POINT_EXPIRE = "WALLET_POINT_EXPIRE",
+}
+
+/**
+ * An enumeration.
+ */
+export enum TemplateWhatsappType {
+  ANNIVERSARY_MESSAGE = "ANNIVERSARY_MESSAGE",
+  BALANCE_CREDIT = "BALANCE_CREDIT",
+  BALANCE_DEBIT = "BALANCE_DEBIT",
+  BIRTHDAY_MESSAGE = "BIRTHDAY_MESSAGE",
+  LOW_BALANCE = "LOW_BALANCE",
+  NEW_SIGNUP = "NEW_SIGNUP",
+  ORDER_CANCEL_CREDIT = "ORDER_CANCEL_CREDIT",
+  ORDER_CANCEL_DEBIT = "ORDER_CANCEL_DEBIT",
+  ORDER_CONFIRM = "ORDER_CONFIRM",
+  ORDER_CONFIRM_DEBIT = "ORDER_CONFIRM_DEBIT",
+  ORDER_DELIVERD = "ORDER_DELIVERD",
+  ORDER_FULFILLED = "ORDER_FULFILLED",
+  ORDER_RETURN_CREDIT = "ORDER_RETURN_CREDIT",
+  ORDER_RETURN_DEBIT = "ORDER_RETURN_DEBIT",
+  REFERRAL_INITIATION = "REFERRAL_INITIATION",
+  REFERRAL_SHARED = "REFERRAL_SHARED",
+  REFERRED_MESSAGE = "REFERRED_MESSAGE",
+  REFERRED_ORDER_CONFIRM = "REFERRED_ORDER_CONFIRM",
+  REFERRED_ORDER_FULFILLED = "REFERRED_ORDER_FULFILLED",
+  REFERRED_SIGNUP = "REFERRED_SIGNUP",
+  WALLET_BALANCE = "WALLET_BALANCE",
+  WALLET_POINT_EXPIRE = "WALLET_POINT_EXPIRE",
+}
+
+export enum TemplateWhatsappTypeFilter {
+  ANNIVERSARY_MESSAGE = "ANNIVERSARY_MESSAGE",
+  BALANCE_CREDIT = "BALANCE_CREDIT",
+  BALANCE_DEBIT = "BALANCE_DEBIT",
+  BIRTHDAY_MESSAGE = "BIRTHDAY_MESSAGE",
+  LOW_BALANCE = "LOW_BALANCE",
+  NEW_SIGNUP = "NEW_SIGNUP",
+  ORDER_CANCEL_CREDIT = "ORDER_CANCEL_CREDIT",
+  ORDER_CANCEL_DEBIT = "ORDER_CANCEL_DEBIT",
+  ORDER_CONFIRM = "ORDER_CONFIRM",
+  ORDER_CONFIRM_DEBIT = "ORDER_CONFIRM_DEBIT",
+  ORDER_DELIVERD = "ORDER_DELIVERD",
+  ORDER_FULFILLED = "ORDER_FULFILLED",
+  ORDER_RETURN_CREDIT = "ORDER_RETURN_CREDIT",
+  ORDER_RETURN_DEBIT = "ORDER_RETURN_DEBIT",
+  REFERRED_MESSAGE = "REFERRED_MESSAGE",
+  REFERRED_ORDER_CONFIRM = "REFERRED_ORDER_CONFIRM",
+  REFERRED_ORDER_FULFILLED = "REFERRED_ORDER_FULFILLED",
+  REFERRED_SIGNUP = "REFERRED_SIGNUP",
+  WALLET_BALANCE = "WALLET_BALANCE",
+  WALLET_POINT_EXPIRE = "WALLET_POINT_EXPIRE",
+}
+
+/**
+ * An enumeration.
+ */
+export enum TerritoryErrorCode {
+  INVALID = "INVALID",
+}
+
+/**
+ * An enumeration.
+ */
+export enum TerritoryStatus {
+  ACTIVE = "ACTIVE",
+  DRAFT = "DRAFT",
+}
+
+export enum TerritoryAction {
+  VIEW = "VIEW",
+  SEND_FOR_APPROVAL = "SEND_FOR_APPROVAL",
+  DOWNLOAD_MAP = "DOWNLOAD_MAP"
+}
+
+export enum ApprovalStatusEnum {
+  NOT_SENT_FOR_APPROVAL = "NOT_SENT_FOR_APPROVAL",
+  SENT_FOR_APPROVAL = "SENT_FOR_APPROVAL",
+  APPROVED = "APPROVED"
+}
+
+/**
+ * An enumeration.
+ */
+export enum UpdateCollectionBannerErrorCode {
+  INVALID = "INVALID",
+  INVALID_FILE_FORMAT = "INVALID_FILE_FORMAT",
+}
+
+/**
+ * An enumeration.
+ */
+export enum UserExtraDataCodes {
+  ANNIVERSARY_POINT_UNACTIVE = "ANNIVERSARY_POINT_UNACTIVE",
+  BIRTHDAY_POINT_UNACTIVE = "BIRTHDAY_POINT_UNACTIVE",
+  INVALID_USER_EXTRA_DATA_INPUT = "INVALID_USER_EXTRA_DATA_INPUT",
+  INVALID_USER_EXTRA_DATA_INSTANCE = "INVALID_USER_EXTRA_DATA_INSTANCE",
+  KEY_NUMS_INVALID = "KEY_NUMS_INVALID",
+  REQUIRE_SUPERUSER_PERMISSION = "REQUIRE_SUPERUSER_PERMISSION",
+}
+
+export enum UserSortField {
+  CREATED_ON = "CREATED_ON",
+  DATE_JOINED = "DATE_JOINED",
+  EMAIL = "EMAIL",
+  FIRST_NAME = "FIRST_NAME",
+  LAST_NAME = "LAST_NAME",
+  ORDER_COUNT = "ORDER_COUNT",
+  WALLET_BALANCE = "WALLET_BALANCE",
+}
+
+/**
+ * An enumeration.
+ */
+export enum UserStaffType {
+  RUNNER = "RUNNER",
+  STORE_ADMIN = "STORE_ADMIN",
+  SUPER_ADMIN = "SUPER_ADMIN",
+  COMPANY_ADMIN = "COMPANY_ADMIN"
+}
+
+export enum VoucherDiscountType {
+  FIXED = "FIXED",
+  PERCENTAGE = "PERCENTAGE",
+  SHIPPING = "SHIPPING",
+}
+
+/**
+ * An enumeration.
+ */
+export enum VoucherRuleErrorCodeEnum {
+  DUPLICATE_REQUEST = "DUPLICATE_REQUEST",
+  INVALID = "INVALID",
+  NOT_APPLICABLE = "NOT_APPLICABLE",
+  NOT_FOUND = "NOT_FOUND",
+  NO_VOUCHER_LINKED_TO_CHECKOUT = "NO_VOUCHER_LINKED_TO_CHECKOUT",
+  NO_VOUCHER_RULE_LINK_FOUND = "NO_VOUCHER_RULE_LINK_FOUND",
+  VOUCHER_RULE_DISABLED = "VOUCHER_RULE_DISABLED",
+}
+
+export enum VoucherTypeEnum {
+  ENTIRE_ORDER = "ENTIRE_ORDER",
+  SHIPPING = "SHIPPING",
+  SPECIFIC_PRODUCT = "SPECIFIC_PRODUCT",
+}
+
+/**
+ * An enumeration.
+ */
+export enum WalletLogType {
+  ADD = "ADD",
+  SUB = "SUB",
+}
+
+/**
+ * An enumeration.
+ */
+export enum WalletSourceType {
+  ANNIVERSARY = "ANNIVERSARY",
+  BIRTHDAY = "BIRTHDAY",
+  CASHBACK_COUPON = "CASHBACK_COUPON",
+  CASHBACK_TYPE_COUPON = "CASHBACK_TYPE_COUPON",
+  CUSTOM_FUNCTION = "CUSTOM_FUNCTION",
+  EVERY_PURCHASE = "EVERY_PURCHASE",
+  FIRST_PURCHASE = "FIRST_PURCHASE",
+  MIGRATION = "MIGRATION",
+  ORDER_CANCEL = "ORDER_CANCEL",
+  ORDER_RETURN = "ORDER_RETURN",
+  REFER_A_FRIEND = "REFER_A_FRIEND",
+  REGISTRATION = "REGISTRATION",
+  SCRATCH_CARD = "SCRATCH_CARD",
+  SPIN_WHEEL = "SPIN_WHEEL",
+  TEST = "TEST",
+  VOUCHER_REDEEMED = "VOUCHER_REDEEMED",
+  WALLET_POINTS_EXPIRED = "WALLET_POINTS_EXPIRED",
+  WALLET_TYPE_COUPON = "WALLET_TYPE_COUPON",
+  WALLET_TYPE_VOUCHER_REDEEMED = "WALLET_TYPE_VOUCHER_REDEEMED",
+}
+
+/**
+ * An enumeration.
+ */
+export enum WarehouseErrorCode {
+  ALREADY_EXISTS = "ALREADY_EXISTS",
+  GRAPHQL_ERROR = "GRAPHQL_ERROR",
+  INVALID = "INVALID",
+  NOT_FOUND = "NOT_FOUND",
+  REQUIRED = "REQUIRED",
+  UNIQUE = "UNIQUE",
+}
+
+export enum WarehouseSortField {
+  NAME = "NAME",
+}
+
+/**
+ * An enumeration.
+ */
+export enum WebhookErrorCode {
+  GRAPHQL_ERROR = "GRAPHQL_ERROR",
+  INVALID = "INVALID",
+  NOT_FOUND = "NOT_FOUND",
+  REQUIRED = "REQUIRED",
+  UNIQUE = "UNIQUE",
+}
+
+/**
+ * An enumeration.
+ */
+export enum WebhookEventTypeEnum {
+  ANY_EVENTS = "ANY_EVENTS",
+  CHECKOUT_CREATED = "CHECKOUT_CREATED",
+  CHECKOUT_QUANTITY_CHANGED = "CHECKOUT_QUANTITY_CHANGED",
+  CHECKOUT_SHIPPING_ADDRESS_UPDATED = "CHECKOUT_SHIPPING_ADDRESS_UPDATED",
+  CHECKOUT_UPDATED = "CHECKOUT_UPDATED",
+  CHECKOUT_VOUCHER_UPDATED = "CHECKOUT_VOUCHER_UPDATED",
+  CUSTOMER_CREATED = "CUSTOMER_CREATED",
+  FULFILLMENT_CREATED = "FULFILLMENT_CREATED",
+  INVOICE_DELETED = "INVOICE_DELETED",
+  INVOICE_REQUESTED = "INVOICE_REQUESTED",
+  INVOICE_SENT = "INVOICE_SENT",
+  ORDER_CANCELLED = "ORDER_CANCELLED",
+  ORDER_CREATED = "ORDER_CREATED",
+  ORDER_EDITED = "ORDER_EDITED",
+  ORDER_FULFILLED = "ORDER_FULFILLED",
+  ORDER_FULLY_PAID = "ORDER_FULLY_PAID",
+  ORDER_SHIPPED = "ORDER_SHIPPED",
+  ORDER_UPDATED = "ORDER_UPDATED",
+  PRODUCT_CREATED = "PRODUCT_CREATED",
+  PRODUCT_UPDATED = "PRODUCT_UPDATED",
+}
+
+export enum WebhookSortField {
+  APP = "APP",
+  NAME = "NAME",
+  SERVICE_ACCOUNT = "SERVICE_ACCOUNT",
+  TARGET_URL = "TARGET_URL",
+}
+
+/**
+ * An enumeration.
+ */
+export enum WeightUnitsEnum {
+  G = "G",
+  KG = "KG",
+  LB = "LB",
+  OZ = "OZ",
+}
+
+/**
+ * An enumeration.
+ */
+export enum WhatsappTemplateCode {
+  INVALID = "INVALID",
+  INVALID_WHATSAPP = "INVALID_WHATSAPP",
+}
+
+export enum WhatsappTemplateOrderField {
+  CREATED_DATE = "CREATED_DATE",
+  UPDATED_DATE = "UPDATED_DATE",
+}
+
+export interface AdditionalNotesInput {
+  note?: string | null;
+  file?: any | null;
+}
+
+export interface AddressInput {
+  firstName?: string | null;
+  lastName?: string | null;
+  companyName?: string | null;
+  streetAddress1?: string | null;
+  streetAddress2?: string | null;
+  city?: string | null;
+  cityArea?: string | null;
+  postalCode?: string | null;
+  country?: CountryCode | null;
+  countryArea?: string | null;
+  phone?: string | null;
+  addressType?: AddressTypes | null;
+}
+
+export interface ApiCallsFilterInput {
+  apiName?: string | null;
+  userEmail?: string | null;
+  actionPerformed?: string | null;
+  created?: DateRangeInput | null;
+  search?: string | null;
+}
+
+export interface ApiCallsSortType {
+  direction: OrderDirection;
+  field?: ApiCallsSort | null;
+}
+
+export interface AppFilterInput {
+  search?: string | null;
+  isActive?: boolean | null;
+  type?: AppTypeEnum | null;
+}
+
+export interface AppInput {
+  name?: string | null;
+  isActive?: boolean | null;
+  permissions?: (PermissionEnum | null)[] | null;
+}
+
+export interface AppInstallInput {
+  appName?: string | null;
+  manifestUrl?: string | null;
+  activateAfterInstallation?: boolean | null;
+  permissions?: (PermissionEnum | null)[] | null;
+}
+
+export interface AppSortingInput {
+  direction: OrderDirection;
+  field: AppSortField;
+}
+
+export interface AppTokenInput {
+  name?: string | null;
+  app: string;
+}
+
+export interface ArchiveOrderFilterInput {
+  status?: (OrderStatusFilter | null)[] | null;
+  customer?: string | null;
+  created?: DateRangeInput | null;
+  search?: string | null;
+}
+
+export interface ArchiveOrderSortingInput {
+  direction: OrderDirection;
+  field: ArchiveOrderSortField;
+}
+
+export interface AttributeAssignInput {
+  id: string;
+  type: AttributeTypeEnum;
+}
+
+export interface AttributeCreateInput {
+  inputType?: AttributeInputTypeEnum | null;
+  name: string;
+  slug?: string | null;
+  values?: (AttributeValueCreateInput | null)[] | null;
+  valueRequired?: boolean | null;
+  isVariantOnly?: boolean | null;
+  visibleInStorefront?: boolean | null;
+  filterableInStorefront?: boolean | null;
+  filterableInDashboard?: boolean | null;
+  storefrontSearchPosition?: number | null;
+  availableInGrid?: boolean | null;
+}
+
+export interface AttributeFilterInput {
+  valueRequired?: boolean | null;
+  isVariantOnly?: boolean | null;
+  visibleInStorefront?: boolean | null;
+  filterableInStorefront?: boolean | null;
+  filterableInDashboard?: boolean | null;
+  availableInGrid?: boolean | null;
+  search?: string | null;
+  ids?: (string | null)[] | null;
+  inCollection?: string | null;
+  inCategory?: string | null;
+}
+
+export interface AttributeInput {
+  slug: string;
+  value?: string | null;
+  values?: (string | null)[] | null;
+}
+
+export interface AttributeSortingInput {
+  direction: OrderDirection;
+  field: AttributeSortField;
+}
+
+export interface AttributeUpdateInput {
+  name?: string | null;
+  slug?: string | null;
+  removeValues?: (string | null)[] | null;
+  addValues?: (AttributeValueCreateInput | null)[] | null;
+  valueRequired?: boolean | null;
+  isVariantOnly?: boolean | null;
+  visibleInStorefront?: boolean | null;
+  filterableInStorefront?: boolean | null;
+  filterableInDashboard?: boolean | null;
+  storefrontSearchPosition?: number | null;
+  availableInGrid?: boolean | null;
+}
+
+export interface AttributeValueCreateInput {
+  name: string;
+}
+
+export interface AttributeValueInput {
+  id?: string | null;
+  values: (string | null)[];
+}
+
+export interface AuthorizationKeyInput {
+  key: string;
+  password: string;
+}
+
+export interface BannerInput {
+  type: BannerTypes;
+  link: string;
+  isEnabled?: boolean | null;
+  position: number;
+  text: string;
+  name: string;
+  image?: any | null;
+  imageMobile?: any | null;
+  relatedId?: string | null;
+  slug?: string | null;
+  contentTags?: (string | null)[] | null;
+}
+
+export interface BulkActionCSVLogsFilterInput {
+  apiName?: string | null;
+  userEmail?: string | null;
+  actionPerformed?: string | null;
+  created?: DateRangeInput | null;
+  search?: string | null;
+}
+
+export interface BulkActionCSVLogsSortType {
+  direction: OrderDirection;
+  field?: BulkActionCSVLogsSort | null;
+}
+
+export interface BulkLineInput {
+  weight: any;
+  pricePerUnitWeight: any;
+  sublinesQuantity: number;
+}
+
+export interface CategoryFilterInput {
+  search?: string | null;
+  client?: string | null;
+  ids?: (string | null)[] | null;
+}
+
+export interface CategoryInput {
+  description?: string | null;
+  descriptionJson?: any | null;
+  name?: string | null;
+  slug?: string | null;
+  seo?: SeoInput | null;
+  backgroundImage?: any | null;
+  backgroundImageAlt?: string | null;
+}
+
+export interface CategorySortingInput {
+  direction: OrderDirection;
+  field: CategorySortField;
+}
+
+export interface CheckoutAddNoteInput {
+  message: string;
+}
+
+export interface CheckoutLineInput {
+  quantity: number;
+  variantId: string;
+  price?: any | null;
+  bulkLineInput?: BulkLineInput | null;
+  lineDimensionInput?: LineDimensionInput | null;
+  lineId?: string | null;
+}
+
+export interface ClientDataInput {
+  accessToken: string;
+  apiKey: string;
+  webhookVersion: string;
+  storeName: string;
+  walletSecret: string;
+  webhookSecret: string;
+  features?: FeatureInputEnum[] | null;
+  extraShopifyCred?: (ShopifyExtraCred | null)[] | null;
+}
+
+export interface ClientExportFilterInput {
+  created?: DateRangeInput | null;
+}
+
+export interface ClientFeatureFilterInput {
+  status?: (ClientFeatureStatusFilterEnum | null)[] | null;
+  createdOn?: any | null;
+  client?: string | null;
+  feature?: string | null;
+  created?: DateRangeInput | null;
+  search?: string | null;
+}
+
+export interface ClientFilterInput {
+  id?: string | null;
+  clientName?: string | null;
+  search?: string | null;
+  status?: (ClientStatusFilterEnum | null)[] | null;
+  created?: DateRangeInput | null;
+}
+
+export interface ClientOnBoardInput {
+  shopifyClientExtraData?: ClientDataInput | null;
+  farzicomClientExtraData?: FarzicomClientDataInput | null;
+}
+
+export interface ClientOrder {
+  direction: OrderDirection;
+  field?: ClientOrderField | null;
+}
+
+export interface ClientSignUpInput {
+  email: string;
+  firstName: string;
+  lastName?: string | null;
+  password: string;
+  phone: string;
+  storeUrl: string;
+  platform?: string | null;
+  clientName?: string | null;
+}
+
+export interface CmsBlockFilterInput {
+  group?: string | null;
+  cmsBlockType?: string | null;
+  storeId?: (string | null)[] | null;
+  groupsName?: string | null;
+}
+
+export interface CollectionCreateInput {
+  isPublished?: boolean | null;
+  name?: string | null;
+  slug?: string | null;
+  description?: string | null;
+  descriptionJson?: any | null;
+  backgroundImage?: any | null;
+  backgroundImageAlt?: string | null;
+  seo?: SeoInput | null;
+  publicationDate?: any | null;
+  products?: (string | null)[] | null;
+}
+
+export interface CollectionFilterInput {
+  published?: CollectionPublished | null;
+  search?: string | null;
+  client?: string | null;
+  ids?: (string | null)[] | null;
+}
+
+export interface CollectionInput {
+  isPublished?: boolean | null;
+  name?: string | null;
+  slug?: string | null;
+  description?: string | null;
+  descriptionJson?: any | null;
+  backgroundImage?: any | null;
+  backgroundImageAlt?: string | null;
+  seo?: SeoInput | null;
+  publicationDate?: any | null;
+}
+
+export interface CollectionSortingInput {
+  direction: OrderDirection;
+  field: CollectionSortField;
+}
+
+export interface ComboCreateInput {
+  isPublished?: boolean | null;
+  publicationDate?: any | null;
+  variantId: string;
+  variants?: (string | null)[] | null;
+}
+
+export interface ConfigurationItemInput {
+  name: string;
+  value?: string | null;
+}
+
+export interface CoordinatesInput {
+  ordering?: number | null;
+  lat?: number | null;
+  lng?: number | null;
+}
+
+export interface CustomerExtraDataInput {
+  key?: string | null;
+  value?: string | null;
+}
+
+export interface CustomerFilterInput {
+  dateJoined?: DateRangeInput | null;
+  moneySpent?: PriceRangeInput | null;
+  numberOfOrders?: IntRangeInput | null;
+  placedOrders?: DateRangeInput | null;
+  search?: string | null;
+  tags?: TagsListInput | null;
+  client?: string | null;
+  walletBalance?: PriceRangeClientInput | null;
+  numberOfExternalOrders?: IntRangeClientInput | null;
+  placedExternalOrders?: DateRangeInput | null;
+  externalUserId?: string | null;
+  source?: CustomerSourceInput | null;
+  customerId?: (string | null)[] | null;
+}
+
+export interface CustomerSourceInput {
+  type?: (CustomerSourceType | null)[] | null;
+  client: number;
+}
+
+export interface DateRangeInput {
+  gte?: any | null;
+  lte?: any | null;
+}
+
+export interface DateTimeRangeInput {
+  gte?: any | null;
+  lte?: any | null;
+}
+
+export interface DropOffAdditionalNotesInput {
+  note?: string | null;
+  file?: any | null;
+}
+
+export interface DropOffCreateInput {
+  order?: string | null;
+  runner?: string | null;
+  status?: DropOffStatusInputEnum | null;
+  additionalNotesInput?: (DropOffAdditionalNotesInput | null)[] | null;
+  dropOffDate?: any | null;
+}
+
+export interface DropOffFilterInput {
+  id?: string | null;
+  status?: (DropOffStatusFilter | null)[] | null;
+  runnerId?: string | null;
+  runnerAssigned?: boolean | null;
+  date?: DateRangeInput | null;
+  dropOffDate?: DateRangeInput | null;
+}
+
+export interface EmailTemplateFilterInput {
+  sender?: string | null;
+  subject?: string | null;
+  isEnabled?: boolean | null;
+  client?: string | null;
+  search?: string | null;
+  created?: DateRangeInput | null;
+  updated?: DateRangeInput | null;
+  mailType?: (TemplateMailTypeFilter | null)[] | null;
+}
+
+export interface EmailTemplateInput {
+  htmlBody: string;
+  subject?: string | null;
+  text?: string | null;
+  sender: string;
+  cc?: string | null;
+  mailType?: TemplateMailType | null;
+  isEnabled?: boolean | null;
+  name?: string | null;
+}
+
+export interface EmailTemplateOrder {
+  direction: OrderDirection;
+  field?: EmailTemplateOrderField | null;
+}
+
+export interface ExportClientsInput {
+  scope: ExportScope;
+  filter?: ClientExportFilterInput | null;
+  ids?: string[] | null;
+  fileType: FileTypesEnum;
+}
+
+export interface ExportFileFilterInput {
+  createdAt?: DateTimeRangeInput | null;
+  updatedAt?: DateTimeRangeInput | null;
+  status?: JobStatusEnum | null;
+  user?: string | null;
+  app?: string | null;
+}
+
+export interface ExportFileSortingInput {
+  direction: OrderDirection;
+  field: ExportFileSortField;
+}
+
+export interface ExportInfoInput {
+  attributes?: string[] | null;
+  warehouses?: string[] | null;
+  fields?: ProductFieldEnum[] | null;
+}
+
+export interface ExportProductsInput {
+  scope: ExportScope;
+  filter?: ProductFilterInput | null;
+  ids?: string[] | null;
+  exportInfo?: ExportInfoInput | null;
+  fileType: FileTypesEnum;
+}
+
+export interface FarzicomClientDataInput {
+  url?: string | null;
+  token?: string | null;
+  storeName: string;
+  walletSecret?: string | null;
+  webhookSecret?: string | null;
+  features?: FeatureInputEnum[] | null;
+  clientCode?: string | null;
+  storeOwner?: string | null;
+  status?: ClientStatusEnum | null;
+  storeType?: ClientStoreTypeEnum | null;
+  tier?: ClientTierEnum | null;
+  latitude?: number | null;
+  longitude?: number | null;
+}
+
+export interface FrequencyInput {
+  frequencyType?: FrequencyTypeInputEnum | null;
+  daysOfWeek?: (DaysOfWeek | null)[] | null;
+  startDate: any;
+  endDate: any;
+  slot?: SlotsInput | null;
+  customer: string;
+  isExpress?: boolean | null;
+  status?: FrequencyStatusInput | null;
+}
+
+export interface GarmentCategoryInput {
+  name?: string | null;
+  services?: (string | null)[] | null;
+}
+
+export interface GarmentCreateInput {
+  garmentCategory?: string | null;
+  services?: (string | null)[] | null;
+  stores?: (string | null)[] | null;
+  name?: string | null;
+  shortCode?: string | null;
+  garmentType?: GarmentTypeInputEnum | null;
+  referenceGarment?: string | null;
+  referenceMultiplier?: any | null;
+  measurementUnit?: MeasurementUnitEnum | null;
+  packagingType?: PackagingTypeInputEnum | null;
+  price?: any | null;
+  leftArticle?: string | null;
+  leftArticlePrice?: any | null;
+  rightArticle?: string | null;
+  rightArticlePrice?: any | null;
+  icon?: any | null;
+}
+
+export interface GarmentFilterInput {
+  id?: string | null;
+  garmentCategory?: (string | null)[] | null;
+  search?: string | null;
+  measurementUnit?: (MeasurementUnitFilterEnum | null)[] | null;
+  garmentService?: (string | null)[] | null;
+  garmentType?: (GarmentTypeFilterEnum | null)[] | null;
+}
+
+export interface GarmentOrder {
+  direction: OrderDirection;
+  field?: GarmentOrderField | null;
+}
+
+export interface HolidayFilterInput {
+  fromDate?: any | null;
+  searchYear?: number | null;
+}
+
+export interface HostingInput {
+  image?: any | null;
+  file?: any | null;
+  name: string;
+}
+
+export interface IntRangeClientInput {
+  gte?: number | null;
+  lte?: number | null;
+  client: number;
+}
+
+export interface IntRangeInput {
+  gte?: number | null;
+  lte?: number | null;
+}
+
+export interface LineDimensionInput {
+  numberOfPanels?: number | null;
+  pricePerPanel?: any | null;
+  length: any;
+  breadth: any;
+  areaSquare?: number | null;
+  pricePerArea?: any | null;
+}
+
+export interface MenuCreateInput {
+  name: string;
+  slug?: string | null;
+  items?: (MenuItemInput | null)[] | null;
+  client?: string | null;
+}
+
+export interface MenuItemCreateInput {
+  name: string;
+  url?: string | null;
+  category?: string | null;
+  collection?: string | null;
+  page?: string | null;
+  relatedPermissions?: (PermissionEnum | null)[] | null;
+  menu: string;
+  parent?: string | null;
+}
+
+export interface MenuItemInput {
+  name?: string | null;
+  url?: string | null;
+  category?: string | null;
+  collection?: string | null;
+  page?: string | null;
+  relatedPermissions?: (PermissionEnum | null)[] | null;
+}
+
+export interface MenuItemMoveInput {
+  itemId: string;
+  parentId?: string | null;
+  sortOrder?: number | null;
+}
+
+export interface MenuSortingInput {
+  direction: OrderDirection;
+  field: MenuSortField;
+}
+
+export interface MetadataInput {
+  key: string;
+  value: string;
+}
+
+export interface MetadataInputV2 {
+  key: string;
+  value: string;
+}
+
+export interface MoveProductInput {
+  productId: string;
+  sortOrder?: number | null;
+}
+
+export interface NameTranslationInput {
+  name?: string | null;
+}
+
+export interface OrderFilterInput {
+  paymentStatus?: (PaymentChargeStatusEnum | null)[] | null;
+  shiprocketOrderStatus?: (ShiprocketStatusEnum | null)[] | null;
+  deliveryDate?: DateRangeInput | null;
+  status?: (OrderStatusFilter | null)[] | null;
+  customer?: string | null;
+  created?: DateRangeInput | null;
+  createdTime?: DateTimeRangeInput | null;
+  search?: string | null;
+  tags?: TagsListInput | null;
+  client?: string | null;
+  invoiceDate?: DateRangeInput | null;
+  excludeDiscarded?: boolean | null;
+  customerEmail?: string | null;
+}
+
+export interface OrderSortingInput {
+  direction: OrderDirection;
+  field: OrderSortField;
+}
+
+export interface PageFilterInput {
+  search?: string | null;
+}
+
+export interface PageInput {
+  slug?: string | null;
+  title?: string | null;
+  content?: string | null;
+  contentJson?: any | null;
+  isPublished?: boolean | null;
+  publicationDate?: string | null;
+  seo?: SeoInput | null;
+}
+
+export interface PageSortingInput {
+  direction: OrderDirection;
+  field: PageSortField;
+}
+
+export interface PageTranslationInput {
+  seoTitle?: string | null;
+  seoDescription?: string | null;
+  title?: string | null;
+  content?: string | null;
+  contentJson?: any | null;
+}
+
+export interface PaymentInput {
+  gateway: string;
+  token?: string | null;
+  amount?: any | null;
+  billingAddress?: AddressInput | null;
+  returnUrl?: string | null;
+}
+
+export interface PermissionGroupCreateInput {
+  addPermissions?: PermissionEnum[] | null;
+  addUsers?: string[] | null;
+  name: string;
+}
+
+export interface PermissionGroupFilterInput {
+  search?: string | null;
+}
+
+export interface PermissionGroupSortingInput {
+  direction: OrderDirection;
+  field: PermissionGroupSortField;
+}
+
+export interface PermissionGroupUpdateInput {
+  addPermissions?: PermissionEnum[] | null;
+  addUsers?: string[] | null;
+  name?: string | null;
+  removePermissions?: PermissionEnum[] | null;
+  removeUsers?: string[] | null;
+}
+
+export interface PickUpCreateInput {
+  orders?: (string | null)[] | null;
+  runner?: string | null;
+  status?: PickStatusInputEnum | null;
+  additionalNotesInput?: (AdditionalNotesInput | null)[] | null;
+  isExpress?: boolean | null;
+  frequencyInput?: FrequencyInput | null;
+  slot?: SlotsInput | null;
+  client?: string | null;
+  customer?: string | null;
+  cancelReason?: string | null;
+  remarks?: string | null;
+}
+
+export interface PickupFilterInput {
+  id?: string | null;
+  runnerId?: string | null;
+  runnerAssigned?: boolean | null;
+  status?: (PickStatusFilter | null)[] | null;
+  date?: DateRangeInput | null;
+  customerId?: (string | null)[] | null;
+  store?: (string | null)[] | null;
+  slotDate?: DateRangeInput | null;
+  search?: string | null;
+}
+
+export interface PluginFilterInput {
+  active?: boolean | null;
+  search?: string | null;
+}
+
+export interface PickupSortByInput {
+  direction: OrderDirection;
+  field:PickupSorterField
+}
+
+export interface PluginSortingInput {
+  direction?: OrderDirection;
+  field: PluginSortField;
+}
+
+export interface PluginUpdateInput {
+  active?: boolean | null;
+  configuration?: (ConfigurationItemInput | null)[] | null;
+  metadata?: MetadataInput[] | null;
+  privateMetadata?: MetadataInput[] | null;
+}
+
+export interface PriceRangeClientInput {
+  gte?: number | null;
+  lte?: number | null;
+  client: number;
+}
+
+export interface PriceRangeInput {
+  gte?: number | null;
+  lte?: number | null;
+}
+
+export interface ProductCreateInput {
+  attributes?: (AttributeValueInput | null)[] | null;
+  publicationDate?: any | null;
+  category?: string | null;
+  chargeTaxes?: boolean | null;
+  collections?: (string | null)[] | null;
+  description?: string | null;
+  descriptionJson?: any | null;
+  isPublished?: boolean | null;
+  name?: string | null;
+  slug?: string | null;
+  taxCode?: string | null;
+  seo?: SeoInput | null;
+  weight?: any | null;
+  sku?: string | null;
+  trackInventory?: boolean | null;
+  basePrice?: any | null;
+  visibleInListings?: boolean | null;
+  productType: string;
+  stocks?: StockInput[] | null;
+}
+
+export interface ProductFilterInput {
+  isPublished?: boolean | null;
+  collections?: (string | null)[] | null;
+  categories?: (string | null)[] | null;
+  hasCategory?: boolean | null;
+  attributes?: (AttributeInput | null)[] | null;
+  stockAvailability?: StockAvailability | null;
+  productType?: string | null;
+  stocks?: ProductStockFilterInput | null;
+  search?: string | null;
+  tags?: TagsListInput | null;
+  client?: string | null;
+  price?: PriceRangeInput | null;
+  defaultVariantPrice?: PriceRangeInput | null;
+  discount?: IntRangeInput | null;
+  rating?: IntRangeInput | null;
+  minimalPrice?: PriceRangeInput | null;
+  productTypes?: (string | null)[] | null;
+  searchAdmin?: string | null;
+  ids?: (string | null)[] | null;
+}
+
+export interface ProductInput {
+  attributes?: (AttributeValueInput | null)[] | null;
+  publicationDate?: any | null;
+  category?: string | null;
+  chargeTaxes?: boolean | null;
+  collections?: (string | null)[] | null;
+  description?: string | null;
+  descriptionJson?: any | null;
+  isPublished?: boolean | null;
+  name?: string | null;
+  slug?: string | null;
+  taxCode?: string | null;
+  seo?: SeoInput | null;
+  weight?: any | null;
+  sku?: string | null;
+  trackInventory?: boolean | null;
+  basePrice?: any | null;
+  visibleInListings?: boolean | null;
+}
+
+export interface ProductOrder {
+  direction: OrderDirection;
+  attributeId?: string | null;
+  field?: ProductOrderField | null;
+}
+
+export interface ProductReviewFilterInput {
+  product?: string | null;
+  productId?: string | null;
+  customer?: string | null;
+  created?: DateRangeInput | null;
+  isPublished?: boolean | null;
+  rating?: RatingRangeInput | null;
+  clientId?: string | null;
+  search?: string | null;
+}
+
+export interface ProductReviewImageCreateInput {
+  alt?: string | null;
+  image: any;
+  productReview: string;
+}
+
+export interface ProductReviewInput {
+  clientId?: string | null;
+  externalUserId?: string | null;
+  productId: string;
+  userName?: string | null;
+  userEmail?: string | null;
+  phone?: string | null;
+  title?: string | null;
+  review?: string | null;
+  rating: number;
+  isPublished?: boolean | null;
+  publishedDate?: any | null;
+  verified?: boolean | null;
+  helpfulRatings?: number | null;
+  encryptedToken?: string | null;
+}
+
+export interface ProductReviewOrder {
+  direction: OrderDirection;
+  field?: ProductReviewOrderField | null;
+}
+
+export interface ProductStockFilterInput {
+  warehouseIds?: string[] | null;
+  quantity?: IntRangeInput | null;
+}
+
+export interface ProductTypeFilterInput {
+  search?: string | null;
+  configurable?: ProductTypeConfigurable | null;
+  productType?: ProductTypeEnum | null;
+  ids?: (string | null)[] | null;
+}
+
+export interface ProductTypeInput {
+  name?: string | null;
+  slug?: string | null;
+  hasVariants?: boolean | null;
+  productAttributes?: (string | null)[] | null;
+  variantAttributes?: (string | null)[] | null;
+  isShippingRequired?: boolean | null;
+  isDigital?: boolean | null;
+  weight?: any | null;
+  taxCode?: string | null;
+}
+
+export interface ProductTypeSortingInput {
+  direction: OrderDirection;
+  field: ProductTypeSortField;
+}
+
+export interface ProductVariantBulkCreateInput {
+  attributes: (AttributeValueInput | null)[];
+  costPrice?: any | null;
+  price?: any | null;
+  sku: string;
+  trackInventory?: boolean | null;
+  weight?: any | null;
+  stocks?: StockInput[] | null;
+}
+
+export interface ProductVariantCreateInput {
+  attributes: (AttributeValueInput | null)[];
+  costPrice?: any | null;
+  price?: any | null;
+  sku?: string | null;
+  trackInventory?: boolean | null;
+  weight?: any | null;
+  product: string;
+  stocks?: StockInput[] | null;
+}
+
+export interface ProductVariantInput {
+  attributes?: (AttributeValueInput | null)[] | null;
+  costPrice?: any | null;
+  price?: any | null;
+  sku?: string | null;
+  trackInventory?: boolean | null;
+  weight?: any | null;
+}
+
+export interface RatingRangeInput {
+  gte?: string | null;
+  lte?: string | null;
+}
+
+export interface ReorderInput {
+  id: string;
+  sortOrder?: number | null;
+}
+
+/**
+ * Filtering options for runner attendance.
+ */
+export interface RunnerAttendanceFilterInput {
+  attendance?: (RunnerAttendanceChoices | null)[] | null;
+  date?: DateRangeInput | null;
+}
+
+export interface RunnerAttendanceInput {
+  runnerId?: string | null;
+  attendance?: RunnerAttendanceChoices | null;
+  date?: string | null;
+}
+
+export interface RunnerInput {
+  runner?: string | null;
+  fullName: string;
+  phone: string;
+  email: string;
+  address?: AddressInput | null;
+  storeCode: string;
+  password: string;
+}
+
+export interface SaleFilterInput {
+  status?: (DiscountStatusEnum | null)[] | null;
+  saleType?: DiscountValueTypeEnum | null;
+  started?: DateTimeRangeInput | null;
+  search?: string | null;
+}
+
+export interface SeoInput {
+  title?: string | null;
+  description?: string | null;
+}
+
+export interface ServiceUnitsCreateInput {
+  tat?: string | null;
+  tatExpress?: string | null;
+  serviceRate?: any | null;
+  serviceCode?: string | null;
+  clientIds?: (string | null)[] | null;
+  parentServiceIds?: (string | null)[] | null;
+  thumbnail?: any | null;
+  name?: string | null;
+  unitId: string;
+  serviceType?: ServiceTypeEnum | null;
+}
+
+export interface ServiceUnitsFilterInput {
+  id?: string | null;
+  tat?: string | null;
+  serviceType?: (ServiceTypeFilterEnum | null)[] | null;
+  search?: string | null;
+}
+
+export interface ServiceUnitsInput {
+  tat?: string | null;
+  tatExpress?: string | null;
+  serviceRate?: any | null;
+  serviceCode?: string | null;
+  clientIds?: (string | null)[] | null;
+  parentServiceIds?: (string | null)[] | null;
+  thumbnail?: any | null;
+}
+
+export interface ShippingPriceInput {
+  name?: string | null;
+  price?: any | null;
+  minimumOrderPrice?: any | null;
+  maximumOrderPrice?: any | null;
+  minimumOrderWeight?: any | null;
+  maximumOrderWeight?: any | null;
+  type?: ShippingMethodTypeEnum | null;
+  shippingZone?: string | null;
+}
+
+export interface ShippingZoneCreateInput {
+  name?: string | null;
+  countries?: (string | null)[] | null;
+  default?: boolean | null;
+  addWarehouses?: (string | null)[] | null;
+}
+
+export interface ShippingZoneUpdateInput {
+  name?: string | null;
+  countries?: (string | null)[] | null;
+  default?: boolean | null;
+  addWarehouses?: (string | null)[] | null;
+  removeWarehouses?: (string | null)[] | null;
+}
+
+export interface ShopSettingsInput {
+  headerText?: string | null;
+  description?: string | null;
+  includeTaxesInPrices?: boolean | null;
+  displayGrossPrices?: boolean | null;
+  chargeTaxesOnShipping?: boolean | null;
+  trackInventoryByDefault?: boolean | null;
+  defaultWeightUnit?: WeightUnitsEnum | null;
+  automaticFulfillmentDigitalProducts?: boolean | null;
+  defaultDigitalMaxDownloads?: number | null;
+  defaultDigitalUrlValidDays?: number | null;
+  defaultMailSenderName?: string | null;
+  defaultMailSenderAddress?: string | null;
+  customerSetPasswordUrl?: string | null;
+}
+
+export interface ShopifyExtraCred {
+  accessToken: string;
+  apiKey: string;
+}
+
+export interface SiteDomainInput {
+  domain?: string | null;
+  name?: string | null;
+}
+
+export interface SlotsInput {
+  date: any;
+  startTime: any;
+  endTime: any;
+}
+
+export interface SmsTemplateFilterInput {
+  isEnabled?: boolean | null;
+  client?: string | null;
+  templateType?: (TemplateSmsTypeFilter | null)[] | null;
+  search?: string | null;
+  created?: DateRangeInput | null;
+  updated?: DateRangeInput | null;
+}
+
+export interface SmsTemplateInput {
+  templateContent: string;
+  templateType?: TemplateSmsType | null;
+  isEnabled?: boolean | null;
+  name?: string | null;
+  smsRoute?: string | null;
+  smsTemplateId?: string | null;
+}
+
+export interface SmsTemplateOrder {
+  direction: OrderDirection;
+  field?: SmsTemplateOrderField | null;
+}
+
+export interface StaffCreateInput {
+  firstName?: string | null;
+  lastName?: string | null;
+  email?: string | null;
+  phone?: string | null;
+  isActive?: boolean | null;
+  note?: string | null;
+  addGroups?: string[] | null;
+  redirectUrl?: string | null;
+  clientId?: string | null;
+  isStaff?: boolean | null;
+  staffType?: string | null;
+}
+
+export interface StaffUpdateInput {
+  firstName?: string | null;
+  lastName?: string | null;
+  email?: string | null;
+  phone?: string | null;
+  isActive?: boolean | null;
+  note?: string | null;
+  addGroups?: string[] | null;
+  removeGroups?: string[] | null;
+  staffType?: string | null;
+}
+
+export interface StaffUserInput {
+  status?: StaffMemberStatus | null;
+  search?: string | null;
+}
+
+export interface StockInput {
+  warehouse: string;
+  quantity?: number | null;
+}
+
+export interface TagsListInput {
+  tagsList?: (string | null)[] | null;
+  filterType: TagFilter;
+}
+
+export interface TopUpServiceCreateInput {
+  name?: string | null;
+  primaryServices?: (string | null)[] | null;
+  serviceCharge?: any | null;
+  serviceChargeType?: ServiceChargeTypeEnum | null;
+}
+
+export interface TranslationInput {
+  seoTitle?: string | null;
+  seoDescription?: string | null;
+  name?: string | null;
+  description?: string | null;
+  descriptionJson?: any | null;
+}
+
+export interface UserCreateInput {
+  defaultBillingAddress?: AddressInput | null;
+  defaultShippingAddress?: AddressInput | null;
+  customerId?: string | null;
+  firstName?: string | null;
+  lastName?: string | null;
+  note?: string | null;
+  tag?: CustomerSource | null;
+  extras?: UserExtraDataInputV2 | null;
+  redirectUrl?: string | null;
+}
+
+export interface UserExtraDataInput {
+  user: string;
+  client: string;
+  key: string;
+  value: string;
+}
+
+export interface UserExtraDataInputV2 {
+  gender?: Gender | null;
+  barcode?: string | null;
+  birthday?: any | null;
+  anniversary?: any | null;
+  marketingSource?: string | null;
+  customerGstin?: string | null;
+  remarks?: string | null;
+  discount?: string | null;
+  extraFields?: (CustomerExtraDataInput | null)[] | null;
+}
+
+export interface UserSortingInput {
+  direction: OrderDirection;
+  field: UserSortField;
+}
+
+export interface VoucherFilterInput {
+  status?: (DiscountStatusEnum | null)[] | null;
+  timesUsed?: IntRangeInput | null;
+  discountType?: (VoucherDiscountType | null)[] | null;
+  started?: DateTimeRangeInput | null;
+  search?: string | null;
+}
+
+export interface VoucherRuleLinkInput {
+  code: string;
+  rule: string;
+  isEnabled?: boolean | null;
+}
+
+export interface WalletSourceInput {
+  type?: (WalletSourceType | null)[] | null;
+}
+
+export interface WalletlogfilterInput {
+  client?: string | null;
+  reason?: string | null;
+  customerSearch?: string | null;
+  dateJoined?: DateRangeInput | null;
+  search?: string | null;
+  created?: DateRangeInput | null;
+  source?: WalletSourceInput | null;
+  transactionAmount?: PriceRangeInput | null;
+}
+
+export interface WarehouseAddressInput {
+  streetAddress1: string;
+  streetAddress2?: string | null;
+  city: string;
+  cityArea?: string | null;
+  postalCode?: string | null;
+  country: CountryCode;
+  countryArea?: string | null;
+  phone?: string | null;
+}
+
+export interface WarehouseCreateInput {
+  slug?: string | null;
+  companyName?: string | null;
+  email?: string | null;
+  name: string;
+  address: WarehouseAddressInput;
+  shippingZones?: (string | null)[] | null;
+}
+
+export interface WarehouseFilterInput {
+  search?: string | null;
+  ids?: (string | null)[] | null;
+}
+
+export interface WarehouseSortingInput {
+  direction: OrderDirection;
+  field: WarehouseSortField;
+}
+
+export interface WarehouseUpdateInput {
+  slug?: string | null;
+  companyName?: string | null;
+  email?: string | null;
+  name?: string | null;
+  address?: WarehouseAddressInput | null;
+}
+
+export interface WebhookCreateInput {
+  name?: string | null;
+  targetUrl?: string | null;
+  events?: (WebhookEventTypeEnum | null)[] | null;
+  serviceAccount?: string | null;
+  app?: string | null;
+  isActive?: boolean | null;
+  secretKey?: string | null;
+}
+
+export interface WebhookFilterInput {
+  search?: string | null;
+  isActive?: boolean | null;
+}
+
+export interface WebhookSortingInput {
+  direction: OrderDirection;
+  field: WebhookSortField;
+}
+
+export interface WebhookUpdateInput {
+  name?: string | null;
+  targetUrl?: string | null;
+  events?: (WebhookEventTypeEnum | null)[] | null;
+  serviceAccount?: string | null;
+  app?: string | null;
+  isActive?: boolean | null;
+  secretKey?: string | null;
+}
+
+export interface WhatsappTemplateFilterInput {
+  isEnabled?: boolean | null;
+  client?: string | null;
+  templateType?: (TemplateWhatsappTypeFilter | null)[] | null;
+  search?: string | null;
+  created?: DateRangeInput | null;
+  updated?: DateRangeInput | null;
+}
+
+export interface WhatsappTemplateInput {
+  templateContent: string;
+  templateType?: TemplateWhatsappType | null;
+  isEnabled?: boolean | null;
+  name?: string | null;
+}
+
+export interface WhatsappTemplateOrder {
+  direction: OrderDirection;
+  field?: WhatsappTemplateOrderField | null;
+}
+
+export enum MigrationCustomerFieldEnum {
+  EMAIL = "EMAIL",
+  FIRST_NAME = "FIRST_NAME",
+  LAST_NAME = "LAST_NAME",
+  CUSTOMER_NAME = "CUSTOMER_NAME",
+  PHONE = "PHONE",
+  DATE_JOINED = "DATE_JOINED",
+  IS_STAFF = "IS_STAFF",
+  IS_ACTIVE = "IS_ACTIVE",
+  STREET_ADDRESS_1 = "STREET_ADDRESS_1",
+  STREET_ADDRESS_2 = "STREET_ADDRESS_2",
+  CITY = "CITY",
+  POSTAL_CODE = "POSTAL_CODE",
+  COUNTRY_AREA = "COUNTRY_AREA",
+  FULL_ADDRESS = "FULL_ADDRESS",
+  OLD_STORE = "OLD_STORE",
+  OLD_STORE_EMAIL = "OLD_STORE_EMAIL",
+  OLD_STORE_PHONE = "OLD_STORE_PHONE",
+  OLD_STORE_ADDRESS = "OLD_STORE_ADDRESS",
+  NEW_STORE = "NEW_STORE",
+  NEW_STORE_EMAIL = "NEW_STORE_EMAIL",
+  NEW_STORE_PHONE = "NEW_STORE_PHONE",
+  NEW_STORE_ADDRESS = "NEW_STORE_ADDRESS"
+}
+
+export enum PolygonActionEnum {
+  ADD_NEW_POLYGON = "ADD_NEW_POLYGON",
+  EDIT_POLYGON = "EDIT_POLYGON",
+  DELETE_POLYGON = "DELETE_POLYGON",
+  ASSIGN_POLYGON = "ASSIGN_POLYGON"
+}
+
+export enum OrderFieldEnum {
+  CREATED = "CREATED",
+  STATUS = "STATUS",
+  USER = "USER",
+  PHONE = "PHONE",
+  SHIPPING_ADDRESS = "SHIPPING_ADDRESS",
+  CURRENCY = "CURRENCY",
+  SHIPPING_METHOD = "SHIPPING_METHOD",
+  TOTAL_NET_AMOUNT = "TOTAL_NET_AMOUNT",
+  VOUCHER = "VOUCHER",
+  DISCOUNT_AMOUNT = "DISCOUNT_AMOUNT",
+  VARIANT = "VARIANT",
+  PRODUCT = "PRODUCT",
+  VARIANT_NAME = "VARIANT_NAME",
+  PRODUCT_SKU = "PRODUCT_SKU",
+  QUANTITY = "QUANTITY",
+  GROSS_PRICE = "GROSS_PRICE",
+  TAX_RATE = "TAX_RATE",
+  RAZORPAY = "RAZORPAY",
+  AWB = "AWB",
+  SHIPROCKET_STATUS = "SHIPROCKET_STATUS",
+  PAYMENT_ID = "PAYMENT_ID",
+  TAGS = "TAGS",
+  REASON = "REASON",
+  SERVICE = "SERVICE",
+  NOTE = "NOTE",
+  TOTAL_GARMENT = "TOTAL_GARMENT",
+  RETURN_TOTAL_GARMENT = "RETURN_TOTAL_GARMENT",
+  RETURNED_BY = "RETURNED_BY",
+  RETURNED_BY_FIRST_NAME = "RETURNED_BY_FIRST_NAME",
+  RETURNED_BY_LAST_NAME = "RETURNED_BY_LAST_NAME",
+  CANCELED_DATE = "CANCELED_DATE"
+}
+
+
+//==============================================================
+// END Enums and Input Objects
+//==============================================================

@@ -1,0 +1,433 @@
+{
+  "apps": [
+    {
+      "app": "Runner App",
+      "menus": [
+        {
+          "title": "Terms and Conditions",
+          "content": "<h2>Acceptance Of Terms</h2>\n<p>The terms and conditions set forth below (\"Terms of Use\") and the Privacy Policy (as defined below) constitute a legally binding agreement between Tumblebly and you. These Terms of Use contain provisions that define your limits, legal rights and obligations with respect to your use of and participation in the Tumblebly mobile application, including the classified advertisements, forums, various social functions and internal links, and all content and functionality services available through the Tumblebly mobile application.</p>\n<p>You acknowledge and agree that this mobile application, serves as a platform for users registering for Services presented, promoted, and displayed in the application, and by clicking on \"Accept & Proceed\" you hereby agree that (1) you have the authority to enter into these Terms of Use, and (2) you agree to be bound by all terms and conditions of these Terms of Use and any other documents incorporated by reference herein. If you do not agree to any of the provisions set forth in the Terms of Use, dated as communicated viewing or participation in this Mobile Application, you should not access or use the Mobile Application.</p>\n<p>We may modify these Terms of Use from time to time and such modification shall be effective upon posting on our mobile application. You agree to be bound by any modification to this Agreement when you use our mobile application after any such modification is posted. It is your responsibility to review the Terms of Use for any changes.</p>\n<h2>General Registration Requirements And Eligibility Criteria To Use The Website</h2>\n<p>In consideration of your use of our mobile application, you specifically represent that you are of legal age (18 years and above) to form a legally binding and enforceable contract and are not a person barred from receiving the Services under the laws of India or any other applicable jurisdiction.</p>\n<p>All references to \"you\" or \"your\" as applicable, mean the person that accesses or uses the mobile in any manner. Tumblebly hereby grants you a non-exclusive, revocable license to use the application provided that, you will not copy, distribute, or make derivative works of the application in any medium without Tumblebly's prior written consent and you will otherwise act in accordance with the terms and conditions of the Terms of Use and in accordance with all applicable laws.</p>"
+        },
+        {
+          "title": "Privacy Policy",
+          "content": "<h2>Privacy And Consent</h2>\n  <p>Tumbledry Solutions Private Limited uses and protects all private information that it collects for its customers, through sources such as Customer registration at store, Mobile application, or through its Call center.</p>\n  <p>Any information shared by users is used with consent for the purpose fixed. By submitting the personal information about yourself, you expressly consent in unequivocal terms that the same can be used in the manner deemed fit and proper in the given facts and circumstances.</p>\n  <p>We use this information to give you customized services, including but not limited to, informing you about the status of your order, sharing new and attractive services that we introduce, sharing offers and packages, performing research to get feedback from you on our services.</p>\n  <p>Tumbledry can use multiple channels for reaching out to you, including but not limited to, Voice Calls, Whatsapp messages, Text message, Email and Direct Mailer.</p>"
+        },
+        {
+          "title": "Tumbledry vs Local Dry Cleaners",
+          "content": "<p>Tumbledry App helps you to manage laundry and dry cleaning at a tap of the finger. It provides the most comprehensive, end to end solution for your laundry and dry cleaning needs. Being a customer-centric company, we keep updating our application at regular intervals to keep up the changing customer needs and requirements.</p>\n<p>With an entire range of options available in App, managing your Laundry and Dry Cleaning has become a child’s play. Tumbledry App provides the following functionalities:</p>\n<ol>\n  <li>Select Service from an array of our premium services</li>\n  <li>Schedule Pick Up at time of your choice</li>\n  <li>Reschedule Pick Up request</li>\n  <li>Get Rider details prior to pick up</li>\n  <li>Tracking orders - Every single garment can be tracked</li>\n  <li>Check pending balance against the order</li>\n  <li>Make Online Payments</li>\n  <li>Share feedback</li>\n  <li>Learn about your discount schemes and offers</li>\n</ol>"
+        },
+        {
+          "title": "About Us",
+          "content": "<p>Tumbledry App helps you to manage laundry and dry cleaning at a tap of the finger. It provides the most comprehensive, end to end solution for your laundry and dry cleaning needs. Being a customer-centric company, we keep updating our application at regular intervals to keep up the changing customer needs and requirements.</p>\n<p>With an entire range of options available in App, managing your Laundry and Dry Cleaning has become a child’s play. Tumbledry App provides the following functionalities:</p>\n<ol>\n  <li>Select Service from an array of our premium services</li>\n  <li>Schedule Pick Up at time of your choice</li>\n  <li>Reschedule Pick Up request</li>\n  <li>Get Rider details prior to pick up</li>\n  <li>Tracking orders - Every single garment can be tracked</li>\n  <li>Check pending balance against the order</li>\n  <li>Make Online Payments</li>\n  <li>Share feedback</li>\n  <li>Learn about your discount schemes and offers</li>\n</ol>"
+        },
+        {
+          "title": "Sales Pitch",
+          "content": "<h1>Tumbledry – The Future of Laundry Services</h1>\n<p>At Tumbledry, we believe in revolutionizing the laundry experience. Our app lets you book pick-up and delivery services with just a tap, ensuring that your clothes are cleaned to the highest standards and returned to you quickly and conveniently.</p>\n<h2>Why Choose Tumbledry?</h2>\n<ul>\n  <li><strong>Convenience:</strong> Schedule a pick-up or delivery at your convenience, without ever having to leave your home.</li>\n  <li><strong>Quality:</strong> Our professional cleaning processes ensure that your clothes are treated with the utmost care and returned looking their best.</li>\n  <li><strong>Affordable:</strong> Tumbledry offers competitive pricing that makes premium laundry services accessible to everyone.</li>\n  <li><strong>Eco-Friendly:</strong> We use environmentally responsible cleaning methods to ensure that we care for both your clothes and the planet.</li>\n</ul>\n<p>Experience the future of laundry services today with Tumbledry, where convenience, quality, and affordability meet.</p>"
+        }
+      ],
+      "promotionalMessageConfiguration": [
+        {
+          "promotionalMessage": "Exclusive 20% discount on all products this weekend!",
+          "customersList": "customers_list_1.xlsx",
+          "duration": "1 Aug 24 - 3 Aug 24",
+          "actions": [
+            {
+              "key": "delete",
+              "label": "Delete Promotion"
+            }
+          ]
+        },
+        {
+          "promotionalMessage": "Buy 1 Get 1 Free on all accessories!",
+          "customersList": "customers_list_2.xlsx",
+          "duration": "5 Aug 24 - 6 Aug 24",
+          "actions": [
+            {
+              "key": "delete",
+              "label": "Delete Promotion"
+            }
+          ]
+        },
+        {
+          "promotionalMessage": "Flash Sale: Up to 50% off on electronics!",
+          "customersList": "customers_list_3.xlsx",
+          "duration": "10 Aug 24 - 12 Aug 24",
+          "actions": [
+            {
+              "key": "delete",
+              "label": "Delete Promotion"
+            }
+          ]
+        },
+        {
+          "promotionalMessage": "Free shipping on orders over $50!",
+          "customersList": "customers_list_4.xlsx",
+          "duration": "15 Aug 24 - 17 Aug 24",
+          "actions": [
+            {
+              "key": "delete",
+              "label": "Delete Promotion"
+            }
+          ]
+        },
+        {
+          "promotionalMessage": "Exclusive deals for premium members!",
+          "customersList": "customers_list_5.xlsx",
+          "duration": "20 Aug 24 - 25 Aug 24",
+          "actions": [
+            {
+              "key": "delete",
+              "label": "Delete Promotion"
+            }
+          ]
+        },
+        {
+          "promotionalMessage": "Sign up now and get a $10 gift card!",
+          "customersList": "customers_list_6.xlsx",
+          "duration": "26 Aug 24 - 30 Aug 24",
+          "actions": [
+            {
+              "key": "delete",
+              "label": "Delete Promotion"
+            }
+          ]
+        },
+        {
+          "promotionalMessage": "Summer Clearance: Up to 70% off!",
+          "customersList": "customers_list_7.xlsx",
+          "duration": "1 Sep 24 - 5 Sep 24",
+          "actions": [
+            {
+              "key": "delete",
+              "label": "Delete Promotion"
+            }
+          ]
+        },
+        {
+          "promotionalMessage": "Midnight Sale: 30% off on select items!",
+          "customersList": "customers_list_8.xlsx",
+          "duration": "10 Sep 24 - 12 Sep 24",
+          "actions": [
+            {
+              "key": "delete",
+              "label": "Delete Promotion"
+            }
+          ]
+        },
+        {
+          "promotionalMessage": "Holiday Special: Free gifts with every purchase!",
+          "customersList": "customers_list_9.xlsx",
+          "duration": "20 Sep 24 - 30 Sep 24",
+          "actions": [
+            {
+              "key": "delete",
+              "label": "Delete Promotion"
+            }
+          ]
+        },
+        {
+          "promotionalMessage": "New Arrivals: 15% off on the latest collection!",
+          "customersList": "customers_list_10.xlsx",
+          "duration": "1 Oct 24 - 7 Oct 24",
+          "actions": [
+            {
+              "key": "delete",
+              "label": "Delete Promotion"
+            }
+          ]
+        }
+      ],
+      "tutorialManagement": [
+        {
+          "tutorialDescription": "How to use the Tumbledry App for the first time.",
+          "uploadedDateAndTime": "12 Aug 2024  10:51:03 AM",
+          "uploadedFile": {
+            "fullFileName": "Tumbledry_App_Tutorial.pdf",
+            "fileType": "pdf",
+            "downloadUrl": "https://www.example.com/downloads/Tumbledry_App_Tutorial.pdf"
+          },
+          "actions": [
+            {
+              "key": "delete",
+              "label": "Delete Tutorial"
+            }
+          ]
+        },
+        {
+          "tutorialDescription": "Understanding the refund process on Tumbledry.",
+          "uploadedDateAndTime": "13 Aug 2024  02:30:45 PM",
+          "uploadedFile": {
+            "fullFileName": "Refund_Procedure_Tutorial.mp4",
+            "fileType": "video",
+            "downloadUrl": "https://www.example.com/downloads/Refund_Procedure_Tutorial.mp4"
+          },
+          "actions": [
+            {
+              "key": "delete",
+              "label": "Delete Tutorial"
+            }
+          ]
+        },
+        {
+          "tutorialDescription": "How to book a pick-up for laundry service.",
+          "uploadedDateAndTime": "14 Aug 2024  11:20:55 AM",
+          "uploadedFile": {
+            "fullFileName": "Pick_Up_Booking_Tutorial.mp3",
+            "fileType": "audio",
+            "downloadUrl": "https://www.example.com/downloads/Pick_Up_Booking_Tutorial.mp3"
+          },
+          "actions": [
+            {
+              "key": "delete",
+              "label": "Delete Tutorial"
+            }
+          ]
+        },
+        {
+          "tutorialDescription": "Using the loyalty program for discounts.",
+          "uploadedDateAndTime": "15 Aug 2024  09:40:23 AM",
+          "uploadedFile": {
+            "fullFileName": "Loyalty_Program_Tutorial.pdf",
+            "fileType": "pdf",
+            "downloadUrl": "https://www.example.com/downloads/Loyalty_Program_Tutorial.pdf"
+          },
+          "actions": [
+            {
+              "key": "delete",
+              "label": "Delete Tutorial"
+            }
+          ]
+        },
+        {
+          "tutorialDescription": "How to refer a friend and earn rewards.",
+          "uploadedDateAndTime": "16 Aug 2024  04:15:37 PM",
+          "uploadedFile": {
+            "fullFileName": "Referral_Program_Tutorial.mp4",
+            "fileType": "video",
+            "downloadUrl": "https://www.example.com/downloads/Referral_Program_Tutorial.mp4"
+          },
+          "actions": [
+            {
+              "key": "delete",
+              "label": "Delete Tutorial"
+            }
+          ]
+        },
+        {
+          "tutorialDescription": "Managing your account settings on the Tumbledry app.",
+          "uploadedDateAndTime": "17 Aug 2024  08:05:50 AM",
+          "uploadedFile": {
+            "fullFileName": "Account_Settings_Tutorial.mp3",
+            "fileType": "audio",
+            "downloadUrl": "https://www.example.com/downloads/Account_Settings_Tutorial.mp3"
+          },
+          "actions": [
+            {
+              "key": "delete",
+              "label": "Delete Tutorial"
+            }
+          ]
+        },
+        {
+          "tutorialDescription": "Understanding the different laundry services offered.",
+          "uploadedDateAndTime": "18 Aug 2024  12:50:10 PM",
+          "uploadedFile": {
+            "fullFileName": "Laundry_Services_Tutorial.mp4",
+            "fileType": "video",
+            "downloadUrl": "https://www.example.com/downloads/Laundry_Services_Tutorial.mp4"
+          },
+          "actions": [
+            {
+              "key": "delete",
+              "label": "Delete Tutorial"
+            }
+          ]
+        },
+        {
+          "tutorialDescription": "How to track your order status.",
+          "uploadedDateAndTime": "19 Aug 2024  03:30:05 PM",
+          "uploadedFile": {
+            "fullFileName": "Order_Tracking_Tutorial.pdf",
+            "fileType": "pdf",
+            "downloadUrl": "https://www.example.com/downloads/Order_Tracking_Tutorial.pdf"
+          },
+          "actions": [
+            {
+              "key": "delete",
+              "label": "Delete Tutorial"
+            }
+          ]
+        },
+        {
+          "tutorialDescription": "Tips for maintaining your laundry items.",
+          "uploadedDateAndTime": "20 Aug 2024  10:25:15 AM",
+          "uploadedFile": {
+            "fullFileName": "Laundry_Maintenance_Tutorial.mp3",
+            "fileType": "audio",
+            "downloadUrl": "https://www.example.com/downloads/Laundry_Maintenance_Tutorial.mp3"
+          },
+          "actions": [
+            {
+              "key": "delete",
+              "label": "Delete Tutorial"
+            }
+          ]
+        }
+      ],
+      "beforeAfterImages": [
+        {
+          "beforeImageUrl": "https://farzistore-media.farziengineer.co/hosted/after2-d64cbd115ef5.png",
+          "afterImageUrl": "https://farzistore-media.farziengineer.co/hosted/before2-cef79e6cee50.png"
+        },
+        {
+          "beforeImageUrl": "https://farzistore-media.farziengineer.co/hosted/before3-d8846378f873.png",
+          "afterImageUrl": "https://farzistore-media.farziengineer.co/hosted/after3-df38c9752d04.png"
+        },
+        {
+          "beforeImageUrl": "https://farzistore-media.farziengineer.co/hosted/after2-d64cbd115ef5.png",
+          "afterImageUrl": "https://farzistore-media.farziengineer.co/hosted/before2-cef79e6cee50.png"
+        },
+        {
+          "beforeImageUrl": "https://farzistore-media.farziengineer.co/hosted/before3-d8846378f873.png",
+          "afterImageUrl": "https://farzistore-media.farziengineer.co/hosted/after3-df38c9752d04.png"
+        }
+      ]
+    },
+    {
+      "app": "Customer App",
+      "menus": [
+        {
+          "title": "Terms and Conditions",
+          "content": "<h2>Acceptance Of Terms</h2>\n<p>The terms and conditions set forth below (\"Terms of Use\") and the Privacy Policy (as defined below) constitute a legally binding agreement between Tumblebly and you. These Terms of Use contain provisions that define your limits, legal rights and obligations with respect to your use of and participation in the Tumblebly mobile application, including the classified advertisements, forums, various social functions and internal links, and all content and functionality services available through the Tumblebly mobile application.</p>\n<p>You acknowledge and agree that this mobile application, serves as a platform for users registering for Services presented, promoted, and displayed in the application, and by clicking on \"Accept & Proceed\" you hereby agree that (1) you have the authority to enter into these Terms of Use, and (2) you agree to be bound by all terms and conditions of these Terms of Use and any other documents incorporated by reference herein. If you do not agree to any of the provisions set forth in the Terms of Use, dated as communicated viewing or participation in this Mobile Application, you should not access or use the Mobile Application.</p>\n<p>We may modify these Terms of Use from time to time and such modification shall be effective upon posting on our mobile application. You agree to be bound by any modification to this Agreement when you use our mobile application after any such modification is posted. It is your responsibility to review the Terms of Use for any changes.</p>\n<h2>General Registration Requirements And Eligibility Criteria To Use The Website</h2>\n<p>In consideration of your use of our mobile application, you specifically represent that you are of legal age (18 years and above) to form a legally binding and enforceable contract and are not a person barred from receiving the Services under the laws of India or any other applicable jurisdiction.</p>\n<p>All references to \"you\" or \"your\" as applicable, mean the person that accesses or uses the mobile in any manner. Tumblebly hereby grants you a non-exclusive, revocable license to use the application provided that, you will not copy, distribute, or make derivative works of the application in any medium without Tumblebly's prior written consent and you will otherwise act in accordance with the terms and conditions of the Terms of Use and in accordance with all applicable laws.</p>"
+        },
+        {
+          "title": "Privacy Policy",
+          "content": "<h2>Privacy And Consent</h2>\n  <p>Tumbledry Solutions Private Limited uses and protects all private information that it collects for its customers, through sources such as Customer registration at store, Mobile application, or through its Call center.</p>\n  <p>Any information shared by users is used with consent for the purpose fixed. By submitting the personal information about yourself, you expressly consent in unequivocal terms that the same can be used in the manner deemed fit and proper in the given facts and circumstances.</p>\n  <p>We use this information to give you customized services, including but not limited to, informing you about the status of your order, sharing new and attractive services that we introduce, sharing offers and packages, performing research to get feedback from you on our services.</p>\n  <p>Tumbledry can use multiple channels for reaching out to you, including but not limited to, Voice Calls, Whatsapp messages, Text message, Email and Direct Mailer.</p>"
+        },
+        {
+          "title": "Refunds",
+          "content": "<h1>Refunds</h1>\n<p>At Tumbledry, we strive to provide the best possible service to our customers. However, in the event that you are not satisfied with the services provided, we have a simple and transparent refund policy in place.</p>\n<h2>Refund Policy</h2>\n<p>If you are unhappy with the laundry or dry cleaning service provided, please contact us within 24 hours of receiving the service. We will investigate the issue and, if deemed appropriate, process your refund request. Refunds will be issued via the same payment method used for the transaction.</p>\n<h2>Conditions for Refund</h2>\n<ul>\n  <li>Refunds can be requested if the clothes are damaged or not cleaned according to the agreed service standards.</li>\n  <li>Refund requests must be made within 24 hours of receiving the service.</li>\n  <li>Refunds are not applicable for any damage caused due to improper handling of garments by the customer before or after the service.</li>\n  <li>Partial refunds may be issued for services that were not delivered as promised, at the discretion of Tumbledry management.</li>\n  <li>In case of a payment error or system glitch, Tumbledry will process a full refund for the affected transactions.</li>\n</ul>\n<h2>How to Request a Refund</h2>\n<p>To request a refund, follow these simple steps:</p>\n<ol>\n  <li>Contact Tumbledry customer support via the mobile app, website, or by calling the support helpline.</li>\n  <li>Provide the order details and explain the reason for your refund request.</li>\n  <li>Our team will verify your complaint and, if eligible, initiate the refund process.</li>\n</ol>\n<p>Refund requests are typically processed within 7 business days. We appreciate your understanding and strive to resolve any issues in the most efficient manner possible.</p>"
+        },
+        {
+          "title": "Returns",
+          "content": "<h1>Returns</h1>\n<p>At Tumbledry, we value customer satisfaction and aim to make the returns process as simple and transparent as possible. If you are not completely satisfied with the services provided, we offer an easy and hassle-free returns process for eligible items.</p>\n<h2>Returns Policy</h2>\n<p>If you wish to return any items due to dissatisfaction or damage, please contact us within 48 hours of receiving the service. Returns will be processed based on the circumstances and in accordance with the following guidelines:</p>\n<h2>Conditions for Returns</h2>\n<ul>\n  <li>Items must be returned within 48 hours of receiving the service for a valid return request.</li>\n  <li>Items must be in their original condition (not damaged or altered) to qualify for a return.</li>\n  <li>Returns are only applicable to garments or items that were not cleaned, processed, or returned as promised.</li>\n  <li>Returns are not allowed for items that have been mishandled by the customer after delivery or pickup.</li>\n  <li>If the garment is stained or damaged due to any factor outside of our control, it is not eligible for return.</li>\n</ul>\n<h2>How to Return Items</h2>\n<p>Returning items is simple and can be done in the following steps:</p>\n<ol>\n  <li>Contact our customer support team via the Tumbledry mobile app, website, or call our helpline number.</li>\n  <li>Provide details of the garment and the reason for the return request.</li>\n  <li>Our team will assess your request and, if applicable, arrange for the return of the items.</li>\n  <li>The return will be processed once the items are inspected and verified.</li>\n</ol>\n<p>Please note that returns are subject to inspection, and any items that do not meet our returns policy criteria may not be eligible for a return.</p>\n<h2>Return Exceptions</h2>\n<p>Some items may not be eligible for return, including but not limited to:</p>\n<ul>\n  <li>Garments that have been altered, washed, or worn after delivery.</li>\n  <li>Items that have been customized or personalized.</li>\n  <li>Any garments that were not cleaned or handled according to our standards.</li>\n</ul>\n<p>If you have any questions or concerns, please reach out to our customer support team for assistance.</p>"
+        },
+        {
+          "title": "About Us",
+          "content": "<p>Tumbledry App helps you to manage laundry and dry cleaning at a tap of the finger. It provides the most comprehensive, end to end solution for your laundry and dry cleaning needs. Being a customer-centric company, we keep updating our application at regular intervals to keep up the changing customer needs and requirements.</p>\n<p>With an entire range of options available in App, managing your Laundry and Dry Cleaning has become a child’s play. Tumbledry App provides the following functionalities:</p>\n<ol>\n  <li>Select Service from an array of our premium services</li>\n  <li>Schedule Pick Up at time of your choice</li>\n  <li>Reschedule Pick Up request</li>\n  <li>Get Rider details prior to pick up</li>\n  <li>Tracking orders - Every single garment can be tracked</li>\n  <li>Check pending balance against the order</li>\n  <li>Make Online Payments</li>\n  <li>Share feedback</li>\n  <li>Learn about your discount schemes and offers</li>\n</ol>"
+        }
+      ],
+      "promotionalMessageConfiguration": [
+        {
+          "promotionalMessage": "Exclusive 15% discount for first-time users of the app!",
+          "customersList": "customers_list_1.xlsx",
+          "duration": "5 Jul 24 - 7 Jul 24",
+          "actions": [
+            {
+              "key": "delete",
+              "label": "Delete Promotion"
+            }
+          ]
+        },
+        {
+          "promotionalMessage": "Free delivery on orders above $30!",
+          "customersList": "customers_list_2.xlsx",
+          "duration": "10 Jul 24 - 12 Jul 24",
+          "actions": [
+            {
+              "key": "delete",
+              "label": "Delete Promotion"
+            }
+          ]
+        },
+        {
+          "promotionalMessage": "Get 20% off on all laundry services this weekend!",
+          "customersList": "customers_list_3.xlsx",
+          "duration": "20 Jul 24 - 22 Jul 24",
+          "actions": [
+            {
+              "key": "delete",
+              "label": "Delete Promotion"
+            }
+          ]
+        },
+        {
+          "promotionalMessage": "Buy 2, Get 1 Free on dry cleaning services!",
+          "customersList": "customers_list_4.xlsx",
+          "duration": "25 Jul 24 - 28 Jul 24",
+          "actions": [
+            {
+              "key": "delete",
+              "label": "Delete Promotion"
+            }
+          ]
+        },
+        {
+          "promotionalMessage": "Sign up for our premium plan and get 1 month free!",
+          "customersList": "customers_list_5.xlsx",
+          "duration": "1 Aug 24 - 5 Aug 24",
+          "actions": [
+            {
+              "key": "delete",
+              "label": "Delete Promotion"
+            }
+          ]
+        },
+        {
+          "promotionalMessage": "Refer a friend and earn $10 credit!",
+          "customersList": "customers_list_6.xlsx",
+          "duration": "10 Aug 24 - 15 Aug 24",
+          "actions": [
+            {
+              "key": "delete",
+              "label": "Delete Promotion"
+            }
+          ]
+        },
+        {
+          "promotionalMessage": "Early bird special: 10% off on all services before 10 AM!",
+          "customersList": "customers_list_7.xlsx",
+          "duration": "1 Sep 24 - 5 Sep 24",
+          "actions": [
+            {
+              "key": "delete",
+              "label": "Delete Promotion"
+            }
+          ]
+        },
+        {
+          "promotionalMessage": "Join our loyalty program for exclusive discounts!",
+          "customersList": "customers_list_8.xlsx",
+          "duration": "10 Sep 24 - 15 Sep 24",
+          "actions": [
+            {
+              "key": "delete",
+              "label": "Delete Promotion"
+            }
+          ]
+        },
+        {
+          "promotionalMessage": "Get 25% off your next order when you share a photo of your cleaned items!",
+          "customersList": "customers_list_9.xlsx",
+          "duration": "20 Sep 24 - 25 Sep 24",
+          "actions": [
+            {
+              "key": "delete",
+              "label": "Delete Promotion"
+            }
+          ]
+        },
+        {
+          "promotionalMessage": "Happy Holidays! Enjoy a special 30% off on all orders!",
+          "customersList": "customers_list_10.xlsx",
+          "duration": "1 Oct 24 - 5 Oct 24",
+          "actions": [
+            {
+              "key": "delete",
+              "label": "Delete Promotion"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+/* tslint:disable */
+/* eslint-disable */
+// This file was automatically generated and should not be edited.
+
+// ====================================================
+// GraphQL fragment: WebhooksDetailsFragment
+// ====================================================
+
+export interface WebhooksDetailsFragment_app {
+  __typename: "App";
+  /**
+   * The ID of the object.
+   */
+  id: string;
+  /**
+   * Name of the app.
+   */
+  name: string | null;
+}
+
+export interface WebhooksDetailsFragment {
+  __typename: "Webhook";
+  /**
+   * The ID of the object.
+   */
+  id: string;
+  name: string;
+  isActive: boolean;
+  app: WebhooksDetailsFragment_app;
+}

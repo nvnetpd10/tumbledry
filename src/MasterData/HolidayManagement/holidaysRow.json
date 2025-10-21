@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "date": "01-January-2025",
+    "reason": "New Year's Day"
+  },
+  {
+    "id": 2,
+    "date": "20-January-2025",
+    "reason": "National Holiday"
+  },
+  {
+    "id": 3,
+    "date": "14-February-2025",
+    "reason": "Valentine's Day"
+  },
+  {
+    "id": 4,
+    "date": "17-March-2025",
+    "reason": "St. Patrick's Day"
+  },
+  {
+    "id": 5,
+    "date": "01-April-2025",
+    "reason": "April Fool's Day"
+  },
+  {
+    "id": 6,
+    "date": "22-April-2025",
+    "reason": "Earth Day"
+  },
+  {
+    "id": 7,
+    "date": "01-May-2025",
+    "reason": "Labor Day"
+  },
+  {
+    "id": 8,
+    "date": "14-June-2025",
+    "reason": "Flag Day"
+  },
+  {
+    "id": 9,
+    "date": "04-July-2025",
+    "reason": "Independence Day"
+  },
+  {
+    "id": 10,
+    "date": "02-September-2025",
+    "reason": "Labor Day (US)"
+  },
+  {
+    "id": 11,
+    "date": "31-October-2025",
+    "reason": "Halloween"
+  },
+  {
+    "id": 12,
+    "date": "11-November-2025",
+    "reason": "Veterans Day"
+  },
+  {
+    "id": 13,
+    "date": "28-November-2025",
+    "reason": "Thanksgiving Day"
+  },
+  {
+    "id": 14,
+    "date": "24-December-2025",
+    "reason": "Christmas Eve"
+  },
+  {
+    "id": 15,
+    "date": "25-December-2025",
+    "reason": "Christmas Day"
+  },
+  {
+    "id": 16,
+    "date": "02-February-2025",
+    "reason": "Groundhog Day"
+  },
+  {
+    "id": 17,
+    "date": "05-May-2025",
+    "reason": "Cinco de Mayo"
+  },
+  {
+    "id": 18,
+    "date": "21-June-2025",
+    "reason": "Summer Solstice"
+  },
+  {
+    "id": 19,
+    "date": "09-October-2025",
+    "reason": "World Post Day"
+  },
+  {
+    "id": 20,
+    "date": "31-December-2025",
+    "reason": "New Year's Eve"
+  }
+]
